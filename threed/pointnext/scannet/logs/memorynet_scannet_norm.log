@@ -1,0 +1,2677 @@
+random seed 4382
+Param groups = {
+  "decay": {
+    "weight_decay": 0.0001,
+    "params": [
+      "module.in_linear.weight",
+      "module.stage1.sa.mlp.0.weight",
+      "module.stage1.InvResMLPs.0.lba1.0.weight",
+      "module.stage1.InvResMLPs.0.lba2.0.weight",
+      "module.stage1.InvResMLPs.0.lba2.3.weight",
+      "module.stage1.InvResMLPs.1.lba1.0.weight",
+      "module.stage1.InvResMLPs.1.lba2.0.weight",
+      "module.stage1.InvResMLPs.1.lba2.3.weight",
+      "module.stage1.InvResMLPs.2.lba1.0.weight",
+      "module.stage1.InvResMLPs.2.lba2.0.weight",
+      "module.stage1.InvResMLPs.2.lba2.3.weight",
+      "module.stage2.sa.mlp.0.weight",
+      "module.stage2.InvResMLPs.0.lba1.0.weight",
+      "module.stage2.InvResMLPs.0.lba2.0.weight",
+      "module.stage2.InvResMLPs.0.lba2.3.weight",
+      "module.stage2.InvResMLPs.1.lba1.0.weight",
+      "module.stage2.InvResMLPs.1.lba2.0.weight",
+      "module.stage2.InvResMLPs.1.lba2.3.weight",
+      "module.stage2.InvResMLPs.2.lba1.0.weight",
+      "module.stage2.InvResMLPs.2.lba2.0.weight",
+      "module.stage2.InvResMLPs.2.lba2.3.weight",
+      "module.stage2.InvResMLPs.3.lba1.0.weight",
+      "module.stage2.InvResMLPs.3.lba2.0.weight",
+      "module.stage2.InvResMLPs.3.lba2.3.weight",
+      "module.stage2.InvResMLPs.4.lba1.0.weight",
+      "module.stage2.InvResMLPs.4.lba2.0.weight",
+      "module.stage2.InvResMLPs.4.lba2.3.weight",
+      "module.stage2.InvResMLPs.5.lba1.0.weight",
+      "module.stage2.InvResMLPs.5.lba2.0.weight",
+      "module.stage2.InvResMLPs.5.lba2.3.weight",
+      "module.stage3.sa.mlp.0.weight",
+      "module.stage3.InvResMLPs.0.lba1.0.weight",
+      "module.stage3.InvResMLPs.0.lba2.0.weight",
+      "module.stage3.InvResMLPs.0.lba2.3.weight",
+      "module.stage3.InvResMLPs.1.lba1.0.weight",
+      "module.stage3.InvResMLPs.1.lba2.0.weight",
+      "module.stage3.InvResMLPs.1.lba2.3.weight",
+      "module.stage3.InvResMLPs.2.lba1.0.weight",
+      "module.stage3.InvResMLPs.2.lba2.0.weight",
+      "module.stage3.InvResMLPs.2.lba2.3.weight",
+      "module.stage4.sa.mlp.0.weight",
+      "module.stage4.InvResMLPs.0.lba1.0.weight",
+      "module.stage4.InvResMLPs.0.lba2.0.weight",
+      "module.stage4.InvResMLPs.0.lba2.3.weight",
+      "module.stage4.InvResMLPs.1.lba1.0.weight",
+      "module.stage4.InvResMLPs.1.lba2.0.weight",
+      "module.stage4.InvResMLPs.1.lba2.3.weight",
+      "module.stage4.InvResMLPs.2.lba1.0.weight",
+      "module.stage4.InvResMLPs.2.lba2.0.weight",
+      "module.stage4.InvResMLPs.2.lba2.3.weight",
+      "module.fp1.mlp.0.weight",
+      "module.fp1.mlp.3.weight",
+      "module.pe_gen1.pe_mlp.0.weight",
+      "module.pe_gen1.pe_mlp.3.weight",
+      "module.coarse_mlp1.0.weight",
+      "module.coarse_mlp1.3.weight",
+      "module.memory1.attention.q_proj.weight",
+      "module.memory1.attention.k_proj.weight",
+      "module.memory1.attention.v_proj.weight",
+      "module.memory1.attn_mlp.0.weight",
+      "module.memory1.attn_mlp.4.weight",
+      "module.fp2.mlp.0.weight",
+      "module.fp2.mlp.3.weight",
+      "module.pe_gen2.pe_mlp.0.weight",
+      "module.pe_gen2.pe_mlp.3.weight",
+      "module.coarse_mlp2.0.weight",
+      "module.coarse_mlp2.3.weight",
+      "module.memory2.attention.q_proj.weight",
+      "module.memory2.attention.k_proj.weight",
+      "module.memory2.attention.v_proj.weight",
+      "module.memory2.attn_mlp.0.weight",
+      "module.memory2.attn_mlp.4.weight",
+      "module.fp3.mlp.0.weight",
+      "module.fp3.mlp.3.weight",
+      "module.fp4.mlp.0.weight",
+      "module.fp4.mlp.3.weight",
+      "module.out_mlp.0.weight",
+      "module.out_mlp.4.weight"
+    ]
+  },
+  "no_decay": {
+    "weight_decay": 0,
+    "params": [
+      "module.in_linear.bias",
+      "module.stage1.sa.mlp.1.weight",
+      "module.stage1.sa.mlp.1.bias",
+      "module.stage1.InvResMLPs.0.lba1.1.weight",
+      "module.stage1.InvResMLPs.0.lba1.1.bias",
+      "module.stage1.InvResMLPs.0.lba2.1.weight",
+      "module.stage1.InvResMLPs.0.lba2.1.bias",
+      "module.stage1.InvResMLPs.0.lba2.4.weight",
+      "module.stage1.InvResMLPs.0.lba2.4.bias",
+      "module.stage1.InvResMLPs.1.lba1.1.weight",
+      "module.stage1.InvResMLPs.1.lba1.1.bias",
+      "module.stage1.InvResMLPs.1.lba2.1.weight",
+      "module.stage1.InvResMLPs.1.lba2.1.bias",
+      "module.stage1.InvResMLPs.1.lba2.4.weight",
+      "module.stage1.InvResMLPs.1.lba2.4.bias",
+      "module.stage1.InvResMLPs.2.lba1.1.weight",
+      "module.stage1.InvResMLPs.2.lba1.1.bias",
+      "module.stage1.InvResMLPs.2.lba2.1.weight",
+      "module.stage1.InvResMLPs.2.lba2.1.bias",
+      "module.stage1.InvResMLPs.2.lba2.4.weight",
+      "module.stage1.InvResMLPs.2.lba2.4.bias",
+      "module.stage2.sa.mlp.1.weight",
+      "module.stage2.sa.mlp.1.bias",
+      "module.stage2.InvResMLPs.0.lba1.1.weight",
+      "module.stage2.InvResMLPs.0.lba1.1.bias",
+      "module.stage2.InvResMLPs.0.lba2.1.weight",
+      "module.stage2.InvResMLPs.0.lba2.1.bias",
+      "module.stage2.InvResMLPs.0.lba2.4.weight",
+      "module.stage2.InvResMLPs.0.lba2.4.bias",
+      "module.stage2.InvResMLPs.1.lba1.1.weight",
+      "module.stage2.InvResMLPs.1.lba1.1.bias",
+      "module.stage2.InvResMLPs.1.lba2.1.weight",
+      "module.stage2.InvResMLPs.1.lba2.1.bias",
+      "module.stage2.InvResMLPs.1.lba2.4.weight",
+      "module.stage2.InvResMLPs.1.lba2.4.bias",
+      "module.stage2.InvResMLPs.2.lba1.1.weight",
+      "module.stage2.InvResMLPs.2.lba1.1.bias",
+      "module.stage2.InvResMLPs.2.lba2.1.weight",
+      "module.stage2.InvResMLPs.2.lba2.1.bias",
+      "module.stage2.InvResMLPs.2.lba2.4.weight",
+      "module.stage2.InvResMLPs.2.lba2.4.bias",
+      "module.stage2.InvResMLPs.3.lba1.1.weight",
+      "module.stage2.InvResMLPs.3.lba1.1.bias",
+      "module.stage2.InvResMLPs.3.lba2.1.weight",
+      "module.stage2.InvResMLPs.3.lba2.1.bias",
+      "module.stage2.InvResMLPs.3.lba2.4.weight",
+      "module.stage2.InvResMLPs.3.lba2.4.bias",
+      "module.stage2.InvResMLPs.4.lba1.1.weight",
+      "module.stage2.InvResMLPs.4.lba1.1.bias",
+      "module.stage2.InvResMLPs.4.lba2.1.weight",
+      "module.stage2.InvResMLPs.4.lba2.1.bias",
+      "module.stage2.InvResMLPs.4.lba2.4.weight",
+      "module.stage2.InvResMLPs.4.lba2.4.bias",
+      "module.stage2.InvResMLPs.5.lba1.1.weight",
+      "module.stage2.InvResMLPs.5.lba1.1.bias",
+      "module.stage2.InvResMLPs.5.lba2.1.weight",
+      "module.stage2.InvResMLPs.5.lba2.1.bias",
+      "module.stage2.InvResMLPs.5.lba2.4.weight",
+      "module.stage2.InvResMLPs.5.lba2.4.bias",
+      "module.stage3.sa.mlp.1.weight",
+      "module.stage3.sa.mlp.1.bias",
+      "module.stage3.InvResMLPs.0.lba1.1.weight",
+      "module.stage3.InvResMLPs.0.lba1.1.bias",
+      "module.stage3.InvResMLPs.0.lba2.1.weight",
+      "module.stage3.InvResMLPs.0.lba2.1.bias",
+      "module.stage3.InvResMLPs.0.lba2.4.weight",
+      "module.stage3.InvResMLPs.0.lba2.4.bias",
+      "module.stage3.InvResMLPs.1.lba1.1.weight",
+      "module.stage3.InvResMLPs.1.lba1.1.bias",
+      "module.stage3.InvResMLPs.1.lba2.1.weight",
+      "module.stage3.InvResMLPs.1.lba2.1.bias",
+      "module.stage3.InvResMLPs.1.lba2.4.weight",
+      "module.stage3.InvResMLPs.1.lba2.4.bias",
+      "module.stage3.InvResMLPs.2.lba1.1.weight",
+      "module.stage3.InvResMLPs.2.lba1.1.bias",
+      "module.stage3.InvResMLPs.2.lba2.1.weight",
+      "module.stage3.InvResMLPs.2.lba2.1.bias",
+      "module.stage3.InvResMLPs.2.lba2.4.weight",
+      "module.stage3.InvResMLPs.2.lba2.4.bias",
+      "module.stage4.sa.mlp.1.weight",
+      "module.stage4.sa.mlp.1.bias",
+      "module.stage4.InvResMLPs.0.lba1.1.weight",
+      "module.stage4.InvResMLPs.0.lba1.1.bias",
+      "module.stage4.InvResMLPs.0.lba2.1.weight",
+      "module.stage4.InvResMLPs.0.lba2.1.bias",
+      "module.stage4.InvResMLPs.0.lba2.4.weight",
+      "module.stage4.InvResMLPs.0.lba2.4.bias",
+      "module.stage4.InvResMLPs.1.lba1.1.weight",
+      "module.stage4.InvResMLPs.1.lba1.1.bias",
+      "module.stage4.InvResMLPs.1.lba2.1.weight",
+      "module.stage4.InvResMLPs.1.lba2.1.bias",
+      "module.stage4.InvResMLPs.1.lba2.4.weight",
+      "module.stage4.InvResMLPs.1.lba2.4.bias",
+      "module.stage4.InvResMLPs.2.lba1.1.weight",
+      "module.stage4.InvResMLPs.2.lba1.1.bias",
+      "module.stage4.InvResMLPs.2.lba2.1.weight",
+      "module.stage4.InvResMLPs.2.lba2.1.bias",
+      "module.stage4.InvResMLPs.2.lba2.4.weight",
+      "module.stage4.InvResMLPs.2.lba2.4.bias",
+      "module.fp1.mlp.1.weight",
+      "module.fp1.mlp.1.bias",
+      "module.fp1.mlp.4.weight",
+      "module.fp1.mlp.4.bias",
+      "module.pe_gen1.pe_mlp.1.weight",
+      "module.pe_gen1.pe_mlp.1.bias",
+      "module.pe_gen1.pe_mlp.3.bias",
+      "module.coarse_mlp1.1.weight",
+      "module.coarse_mlp1.1.bias",
+      "module.coarse_mlp1.3.bias",
+      "module.memory1.attention.q_proj.bias",
+      "module.memory1.attention.k_proj.bias",
+      "module.memory1.attention.v_proj.bias",
+      "module.memory1.attn_mlp.1.weight",
+      "module.memory1.attn_mlp.1.bias",
+      "module.memory1.attn_mlp.4.bias",
+      "module.fp2.mlp.1.weight",
+      "module.fp2.mlp.1.bias",
+      "module.fp2.mlp.4.weight",
+      "module.fp2.mlp.4.bias",
+      "module.pe_gen2.pe_mlp.1.weight",
+      "module.pe_gen2.pe_mlp.1.bias",
+      "module.pe_gen2.pe_mlp.3.bias",
+      "module.coarse_mlp2.1.weight",
+      "module.coarse_mlp2.1.bias",
+      "module.coarse_mlp2.3.bias",
+      "module.memory2.attention.q_proj.bias",
+      "module.memory2.attention.k_proj.bias",
+      "module.memory2.attention.v_proj.bias",
+      "module.memory2.attn_mlp.1.weight",
+      "module.memory2.attn_mlp.1.bias",
+      "module.memory2.attn_mlp.4.bias",
+      "module.fp3.mlp.1.weight",
+      "module.fp3.mlp.1.bias",
+      "module.fp3.mlp.4.weight",
+      "module.fp3.mlp.4.bias",
+      "module.fp4.mlp.1.weight",
+      "module.fp4.mlp.1.bias",
+      "module.fp4.mlp.4.weight",
+      "module.fp4.mlp.4.bias",
+      "module.out_mlp.1.weight",
+      "module.out_mlp.1.bias",
+      "module.out_mlp.4.bias"
+    ]
+  }
+}
+Epoch 0
+
+wall:   0.6287
+floor:   0.9383
+cabinet:   0.2528
+bed:   0.4709
+chair:   0.6639
+sofa:   0.4176
+table:   0.5439
+door:   0.1828
+window:   0.2630
+bookshelf:   0.3343
+picture:   0.0000
+counter:   0.3148
+desk:   0.3354
+curtain:   0.2998
+refrigerator:   0.0000
+shower curtain:   0.2186
+toilet:   0.4779
+sink:   0.2743
+bathtub:   0.6048
+otherfurniture:   0.1776
+val_loss=1.4785, val_miou=0.3700, val_oa=0.7252, val_macc=0.5158
+-------------------------------------------------------
+Epoch 1
+
+wall:   0.6937
+floor:   0.9500
+cabinet:   0.3423
+bed:   0.5501
+chair:   0.6522
+sofa:   0.4426
+table:   0.5827
+door:   0.1935
+window:   0.3528
+bookshelf:   0.4383
+picture:   0.0000
+counter:   0.3207
+desk:   0.3984
+curtain:   0.3999
+refrigerator:   0.1543
+shower curtain:   0.3700
+toilet:   0.5463
+sink:   0.4126
+bathtub:   0.4866
+otherfurniture:   0.1779
+val_loss=1.3869, val_miou=0.4233, val_oa=0.7660, val_macc=0.6107
+-------------------------------------------------------
+Epoch 2
+
+wall:   0.7120
+floor:   0.9513
+cabinet:   0.3603
+bed:   0.4940
+chair:   0.7082
+sofa:   0.4943
+table:   0.5631
+door:   0.3045
+window:   0.4150
+bookshelf:   0.6309
+picture:   0.0932
+counter:   0.4453
+desk:   0.4105
+curtain:   0.4483
+refrigerator:   0.1863
+shower curtain:   0.2951
+toilet:   0.6863
+sink:   0.4505
+bathtub:   0.7429
+otherfurniture:   0.1790
+val_loss=1.3478, val_miou=0.4785, val_oa=0.7808, val_macc=0.6421
+-------------------------------------------------------
+Epoch 3
+
+wall:   0.7336
+floor:   0.9531
+cabinet:   0.4032
+bed:   0.5922
+chair:   0.7437
+sofa:   0.5795
+table:   0.6138
+door:   0.3161
+window:   0.4294
+bookshelf:   0.6044
+picture:   0.1775
+counter:   0.4524
+desk:   0.4348
+curtain:   0.3004
+refrigerator:   0.4170
+shower curtain:   0.3830
+toilet:   0.8459
+sink:   0.5364
+bathtub:   0.7427
+otherfurniture:   0.2360
+val_loss=1.3015, val_miou=0.5248, val_oa=0.8090, val_macc=0.6602
+-------------------------------------------------------
+Epoch 4
+
+wall:   0.7563
+floor:   0.9522
+cabinet:   0.4445
+bed:   0.6877
+chair:   0.8136
+sofa:   0.7710
+table:   0.5813
+door:   0.3203
+window:   0.3736
+bookshelf:   0.7296
+picture:   0.2227
+counter:   0.4668
+desk:   0.4643
+curtain:   0.3240
+refrigerator:   0.3944
+shower curtain:   0.3184
+toilet:   0.5685
+sink:   0.3980
+bathtub:   0.6988
+otherfurniture:   0.2194
+val_loss=1.3260, val_miou=0.5253, val_oa=0.8237, val_macc=0.6618
+-------------------------------------------------------
+Epoch 5
+
+wall:   0.7520
+floor:   0.9560
+cabinet:   0.3621
+bed:   0.7058
+chair:   0.8193
+sofa:   0.6890
+table:   0.6572
+door:   0.4384
+window:   0.4915
+bookshelf:   0.4516
+picture:   0.2643
+counter:   0.5334
+desk:   0.4743
+curtain:   0.4877
+refrigerator:   0.4149
+shower curtain:   0.3690
+toilet:   0.8238
+sink:   0.5553
+bathtub:   0.7303
+otherfurniture:   0.2468
+val_loss=1.2919, val_miou=0.5611, val_oa=0.8184, val_macc=0.7276
+-------------------------------------------------------
+Epoch 6
+
+wall:   0.7694
+floor:   0.9569
+cabinet:   0.4779
+bed:   0.6536
+chair:   0.8462
+sofa:   0.7500
+table:   0.6542
+door:   0.4990
+window:   0.4563
+bookshelf:   0.5291
+picture:   0.2826
+counter:   0.5506
+desk:   0.5055
+curtain:   0.4784
+refrigerator:   0.3212
+shower curtain:   0.4069
+toilet:   0.8941
+sink:   0.5435
+bathtub:   0.7697
+otherfurniture:   0.2955
+val_loss=1.2541, val_miou=0.5820, val_oa=0.8371, val_macc=0.7332
+-------------------------------------------------------
+Epoch 7
+
+wall:   0.7754
+floor:   0.9604
+cabinet:   0.4957
+bed:   0.7210
+chair:   0.7992
+sofa:   0.7246
+table:   0.6689
+door:   0.4750
+window:   0.4941
+bookshelf:   0.6984
+picture:   0.2287
+counter:   0.5679
+desk:   0.5765
+curtain:   0.5103
+refrigerator:   0.3660
+shower curtain:   0.3524
+toilet:   0.4992
+sink:   0.5542
+bathtub:   0.7432
+otherfurniture:   0.3689
+val_loss=1.2566, val_miou=0.5790, val_oa=0.8447, val_macc=0.7475
+-------------------------------------------------------
+Epoch 8
+
+wall:   0.7886
+floor:   0.9579
+cabinet:   0.5299
+bed:   0.6950
+chair:   0.8495
+sofa:   0.7794
+table:   0.6562
+door:   0.5179
+window:   0.5198
+bookshelf:   0.7296
+picture:   0.2254
+counter:   0.5919
+desk:   0.5309
+curtain:   0.6214
+refrigerator:   0.4267
+shower curtain:   0.4787
+toilet:   0.8671
+sink:   0.5842
+bathtub:   0.7620
+otherfurniture:   0.3607
+val_loss=1.2153, val_miou=0.6236, val_oa=0.8597, val_macc=0.7385
+-------------------------------------------------------
+Epoch 9
+
+wall:   0.7872
+floor:   0.9589
+cabinet:   0.5080
+bed:   0.7794
+chair:   0.8138
+sofa:   0.6575
+table:   0.6835
+door:   0.5308
+window:   0.5158
+bookshelf:   0.7251
+picture:   0.2516
+counter:   0.5993
+desk:   0.5693
+curtain:   0.5663
+refrigerator:   0.4782
+shower curtain:   0.5825
+toilet:   0.9035
+sink:   0.6265
+bathtub:   0.7316
+otherfurniture:   0.3805
+val_loss=1.2289, val_miou=0.6325, val_oa=0.8549, val_macc=0.7813
+-------------------------------------------------------
+Epoch 10
+
+wall:   0.8047
+floor:   0.9596
+cabinet:   0.5284
+bed:   0.7879
+chair:   0.8670
+sofa:   0.8247
+table:   0.6801
+door:   0.5657
+window:   0.5400
+bookshelf:   0.7431
+picture:   0.2821
+counter:   0.5994
+desk:   0.5745
+curtain:   0.5567
+refrigerator:   0.5197
+shower curtain:   0.4462
+toilet:   0.8401
+sink:   0.6238
+bathtub:   0.8193
+otherfurniture:   0.4168
+val_loss=1.1932, val_miou=0.6490, val_oa=0.8712, val_macc=0.7620
+-------------------------------------------------------
+Epoch 11
+
+wall:   0.8162
+floor:   0.9605
+cabinet:   0.5028
+bed:   0.7629
+chair:   0.8751
+sofa:   0.7962
+table:   0.6746
+door:   0.5641
+window:   0.5595
+bookshelf:   0.7738
+picture:   0.3036
+counter:   0.6199
+desk:   0.6011
+curtain:   0.6967
+refrigerator:   0.5369
+shower curtain:   0.6012
+toilet:   0.9063
+sink:   0.6215
+bathtub:   0.8342
+otherfurniture:   0.3817
+val_loss=1.1970, val_miou=0.6694, val_oa=0.8733, val_macc=0.7838
+-------------------------------------------------------
+Epoch 12
+
+wall:   0.8162
+floor:   0.9603
+cabinet:   0.5415
+bed:   0.7620
+chair:   0.8673
+sofa:   0.8190
+table:   0.6982
+door:   0.5670
+window:   0.5527
+bookshelf:   0.7810
+picture:   0.3211
+counter:   0.5480
+desk:   0.5629
+curtain:   0.7012
+refrigerator:   0.4436
+shower curtain:   0.5587
+toilet:   0.8743
+sink:   0.5544
+bathtub:   0.8040
+otherfurniture:   0.4039
+val_loss=1.1824, val_miou=0.6569, val_oa=0.8761, val_macc=0.7696
+-------------------------------------------------------
+Epoch 13
+
+wall:   0.8197
+floor:   0.9599
+cabinet:   0.5575
+bed:   0.6631
+chair:   0.8851
+sofa:   0.7937
+table:   0.6758
+door:   0.5907
+window:   0.6026
+bookshelf:   0.7443
+picture:   0.3346
+counter:   0.6737
+desk:   0.5982
+curtain:   0.7206
+refrigerator:   0.5768
+shower curtain:   0.6418
+toilet:   0.9082
+sink:   0.6365
+bathtub:   0.7835
+otherfurniture:   0.3438
+val_loss=1.2027, val_miou=0.6755, val_oa=0.8753, val_macc=0.7882
+-------------------------------------------------------
+Epoch 14
+
+wall:   0.8210
+floor:   0.9624
+cabinet:   0.5675
+bed:   0.8012
+chair:   0.8765
+sofa:   0.7953
+table:   0.6517
+door:   0.5897
+window:   0.5563
+bookshelf:   0.7478
+picture:   0.3266
+counter:   0.5768
+desk:   0.5415
+curtain:   0.7191
+refrigerator:   0.5162
+shower curtain:   0.5762
+toilet:   0.9083
+sink:   0.6328
+bathtub:   0.7995
+otherfurniture:   0.4392
+val_loss=1.1964, val_miou=0.6703, val_oa=0.8790, val_macc=0.7803
+-------------------------------------------------------
+Epoch 15
+
+wall:   0.8287
+floor:   0.9626
+cabinet:   0.5821
+bed:   0.8049
+chair:   0.8773
+sofa:   0.8106
+table:   0.7138
+door:   0.6091
+window:   0.5964
+bookshelf:   0.7654
+picture:   0.3415
+counter:   0.6371
+desk:   0.6195
+curtain:   0.7073
+refrigerator:   0.5250
+shower curtain:   0.6538
+toilet:   0.9229
+sink:   0.6353
+bathtub:   0.7715
+otherfurniture:   0.4378
+val_loss=1.1810, val_miou=0.6901, val_oa=0.8859, val_macc=0.8103
+-------------------------------------------------------
+Epoch 16
+
+wall:   0.8277
+floor:   0.9632
+cabinet:   0.5906
+bed:   0.8094
+chair:   0.8867
+sofa:   0.8163
+table:   0.7189
+door:   0.6131
+window:   0.5816
+bookshelf:   0.7819
+picture:   0.3098
+counter:   0.6527
+desk:   0.6134
+curtain:   0.6611
+refrigerator:   0.5736
+shower curtain:   0.5047
+toilet:   0.9166
+sink:   0.6460
+bathtub:   0.8445
+otherfurniture:   0.4479
+val_loss=1.1581, val_miou=0.6880, val_oa=0.8873, val_macc=0.7913
+-------------------------------------------------------
+Epoch 17
+
+wall:   0.8052
+floor:   0.9606
+cabinet:   0.4942
+bed:   0.7985
+chair:   0.8754
+sofa:   0.7850
+table:   0.7239
+door:   0.6023
+window:   0.5756
+bookshelf:   0.7405
+picture:   0.3149
+counter:   0.6514
+desk:   0.6250
+curtain:   0.5732
+refrigerator:   0.5536
+shower curtain:   0.4591
+toilet:   0.8864
+sink:   0.5979
+bathtub:   0.8197
+otherfurniture:   0.4674
+val_loss=1.2265, val_miou=0.6655, val_oa=0.8737, val_macc=0.7791
+-------------------------------------------------------
+Epoch 18
+
+wall:   0.8329
+floor:   0.9619
+cabinet:   0.5829
+bed:   0.8001
+chair:   0.8860
+sofa:   0.8033
+table:   0.6932
+door:   0.6008
+window:   0.5952
+bookshelf:   0.7161
+picture:   0.3158
+counter:   0.6462
+desk:   0.5951
+curtain:   0.6300
+refrigerator:   0.5373
+shower curtain:   0.5380
+toilet:   0.8916
+sink:   0.6524
+bathtub:   0.7862
+otherfurniture:   0.4644
+val_loss=1.1917, val_miou=0.6765, val_oa=0.8845, val_macc=0.7886
+-------------------------------------------------------
+Epoch 19
+
+wall:   0.8227
+floor:   0.9641
+cabinet:   0.6284
+bed:   0.8209
+chair:   0.8887
+sofa:   0.8241
+table:   0.7286
+door:   0.6015
+window:   0.6255
+bookshelf:   0.7884
+picture:   0.3280
+counter:   0.6520
+desk:   0.6330
+curtain:   0.7134
+refrigerator:   0.5316
+shower curtain:   0.6264
+toilet:   0.9210
+sink:   0.6415
+bathtub:   0.8404
+otherfurniture:   0.4697
+val_loss=1.1628, val_miou=0.7025, val_oa=0.8914, val_macc=0.7950
+-------------------------------------------------------
+Epoch 20
+
+wall:   0.8281
+floor:   0.9612
+cabinet:   0.5676
+bed:   0.7952
+chair:   0.8934
+sofa:   0.7931
+table:   0.7183
+door:   0.6027
+window:   0.5943
+bookshelf:   0.7536
+picture:   0.3461
+counter:   0.6308
+desk:   0.6424
+curtain:   0.6509
+refrigerator:   0.6014
+shower curtain:   0.5836
+toilet:   0.9365
+sink:   0.6439
+bathtub:   0.8398
+otherfurniture:   0.4679
+val_loss=1.1880, val_miou=0.6925, val_oa=0.8848, val_macc=0.7980
+-------------------------------------------------------
+Epoch 21
+
+wall:   0.8281
+floor:   0.9622
+cabinet:   0.6099
+bed:   0.7654
+chair:   0.8624
+sofa:   0.7764
+table:   0.7226
+door:   0.6072
+window:   0.5833
+bookshelf:   0.7856
+picture:   0.3567
+counter:   0.6270
+desk:   0.6339
+curtain:   0.7371
+refrigerator:   0.5812
+shower curtain:   0.6411
+toilet:   0.9319
+sink:   0.6464
+bathtub:   0.8071
+otherfurniture:   0.4905
+val_loss=1.1718, val_miou=0.6978, val_oa=0.8899, val_macc=0.7953
+-------------------------------------------------------
+Epoch 22
+
+wall:   0.8398
+floor:   0.9620
+cabinet:   0.5990
+bed:   0.8005
+chair:   0.8801
+sofa:   0.7576
+table:   0.6986
+door:   0.6128
+window:   0.6435
+bookshelf:   0.7338
+picture:   0.3623
+counter:   0.5952
+desk:   0.6199
+curtain:   0.6946
+refrigerator:   0.4625
+shower curtain:   0.6505
+toilet:   0.9037
+sink:   0.6392
+bathtub:   0.8237
+otherfurniture:   0.5030
+val_loss=1.2289, val_miou=0.6891, val_oa=0.8895, val_macc=0.7978
+-------------------------------------------------------
+Epoch 23
+
+wall:   0.8176
+floor:   0.9621
+cabinet:   0.5704
+bed:   0.7817
+chair:   0.8867
+sofa:   0.7682
+table:   0.7042
+door:   0.5920
+window:   0.6254
+bookshelf:   0.5691
+picture:   0.3422
+counter:   0.6841
+desk:   0.6212
+curtain:   0.7136
+refrigerator:   0.5122
+shower curtain:   0.6203
+toilet:   0.9118
+sink:   0.6225
+bathtub:   0.8318
+otherfurniture:   0.4313
+val_loss=1.2119, val_miou=0.6784, val_oa=0.8771, val_macc=0.7949
+-------------------------------------------------------
+Epoch 24
+
+wall:   0.8364
+floor:   0.9623
+cabinet:   0.6301
+bed:   0.7980
+chair:   0.8974
+sofa:   0.8100
+table:   0.7322
+door:   0.6169
+window:   0.6479
+bookshelf:   0.7587
+picture:   0.3553
+counter:   0.6803
+desk:   0.6283
+curtain:   0.7137
+refrigerator:   0.5978
+shower curtain:   0.5865
+toilet:   0.8676
+sink:   0.6435
+bathtub:   0.8180
+otherfurniture:   0.5135
+val_loss=1.1670, val_miou=0.7047, val_oa=0.8946, val_macc=0.8037
+-------------------------------------------------------
+Epoch 25
+
+wall:   0.8357
+floor:   0.9614
+cabinet:   0.5832
+bed:   0.7985
+chair:   0.8619
+sofa:   0.7449
+table:   0.6810
+door:   0.5852
+window:   0.6475
+bookshelf:   0.7724
+picture:   0.3427
+counter:   0.7066
+desk:   0.5618
+curtain:   0.6998
+refrigerator:   0.5545
+shower curtain:   0.6510
+toilet:   0.9251
+sink:   0.6327
+bathtub:   0.8595
+otherfurniture:   0.4638
+val_loss=1.1894, val_miou=0.6935, val_oa=0.8868, val_macc=0.7900
+-------------------------------------------------------
+Epoch 26
+
+wall:   0.8351
+floor:   0.9620
+cabinet:   0.5818
+bed:   0.8055
+chair:   0.8911
+sofa:   0.7806
+table:   0.7273
+door:   0.5947
+window:   0.6130
+bookshelf:   0.7336
+picture:   0.3490
+counter:   0.6362
+desk:   0.6116
+curtain:   0.7019
+refrigerator:   0.5370
+shower curtain:   0.5232
+toilet:   0.9262
+sink:   0.6162
+bathtub:   0.8516
+otherfurniture:   0.5041
+val_loss=1.2356, val_miou=0.6891, val_oa=0.8896, val_macc=0.7879
+-------------------------------------------------------
+Epoch 27
+
+wall:   0.8279
+floor:   0.9638
+cabinet:   0.6030
+bed:   0.7541
+chair:   0.8989
+sofa:   0.7626
+table:   0.7027
+door:   0.5438
+window:   0.6050
+bookshelf:   0.7803
+picture:   0.3262
+counter:   0.6821
+desk:   0.6001
+curtain:   0.7210
+refrigerator:   0.6075
+shower curtain:   0.6343
+toilet:   0.9412
+sink:   0.6373
+bathtub:   0.8372
+otherfurniture:   0.4788
+val_loss=1.2163, val_miou=0.6954, val_oa=0.8881, val_macc=0.7956
+-------------------------------------------------------
+Epoch 28
+
+wall:   0.8406
+floor:   0.9617
+cabinet:   0.6060
+bed:   0.8114
+chair:   0.8904
+sofa:   0.8264
+table:   0.7121
+door:   0.6501
+window:   0.6112
+bookshelf:   0.8116
+picture:   0.3250
+counter:   0.6768
+desk:   0.6194
+curtain:   0.7116
+refrigerator:   0.6100
+shower curtain:   0.6663
+toilet:   0.9337
+sink:   0.6463
+bathtub:   0.8513
+otherfurniture:   0.4824
+val_loss=1.2243, val_miou=0.7122, val_oa=0.8949, val_macc=0.8106
+-------------------------------------------------------
+Epoch 29
+
+wall:   0.8385
+floor:   0.9617
+cabinet:   0.6404
+bed:   0.7755
+chair:   0.8989
+sofa:   0.8298
+table:   0.7042
+door:   0.6157
+window:   0.6326
+bookshelf:   0.7844
+picture:   0.3439
+counter:   0.6826
+desk:   0.6052
+curtain:   0.7470
+refrigerator:   0.5415
+shower curtain:   0.6492
+toilet:   0.9362
+sink:   0.6347
+bathtub:   0.8340
+otherfurniture:   0.4819
+val_loss=1.2011, val_miou=0.7069, val_oa=0.8939, val_macc=0.8071
+-------------------------------------------------------
+Epoch 30
+
+wall:   0.8219
+floor:   0.9620
+cabinet:   0.5697
+bed:   0.8249
+chair:   0.8983
+sofa:   0.8233
+table:   0.6850
+door:   0.6230
+window:   0.6062
+bookshelf:   0.7271
+picture:   0.3091
+counter:   0.5479
+desk:   0.5908
+curtain:   0.7120
+refrigerator:   0.5916
+shower curtain:   0.4430
+toilet:   0.9143
+sink:   0.6300
+bathtub:   0.8083
+otherfurniture:   0.4839
+val_loss=1.2386, val_miou=0.6786, val_oa=0.8844, val_macc=0.8027
+-------------------------------------------------------
+Epoch 31
+
+wall:   0.8382
+floor:   0.9629
+cabinet:   0.6038
+bed:   0.7905
+chair:   0.8874
+sofa:   0.7923
+table:   0.6909
+door:   0.6213
+window:   0.6589
+bookshelf:   0.7925
+picture:   0.3384
+counter:   0.6272
+desk:   0.5939
+curtain:   0.6907
+refrigerator:   0.5774
+shower curtain:   0.4763
+toilet:   0.9278
+sink:   0.6462
+bathtub:   0.8390
+otherfurniture:   0.4643
+val_loss=1.2279, val_miou=0.6910, val_oa=0.8895, val_macc=0.8012
+-------------------------------------------------------
+Epoch 32
+
+wall:   0.8313
+floor:   0.9624
+cabinet:   0.5797
+bed:   0.7938
+chair:   0.8831
+sofa:   0.7394
+table:   0.7483
+door:   0.5952
+window:   0.6115
+bookshelf:   0.7734
+picture:   0.3638
+counter:   0.6504
+desk:   0.6738
+curtain:   0.7032
+refrigerator:   0.4984
+shower curtain:   0.6090
+toilet:   0.9273
+sink:   0.6293
+bathtub:   0.8526
+otherfurniture:   0.4782
+val_loss=1.2186, val_miou=0.6952, val_oa=0.8895, val_macc=0.8020
+-------------------------------------------------------
+Epoch 33
+
+wall:   0.8400
+floor:   0.9630
+cabinet:   0.6293
+bed:   0.7933
+chair:   0.8946
+sofa:   0.8146
+table:   0.7168
+door:   0.6010
+window:   0.6026
+bookshelf:   0.7816
+picture:   0.3606
+counter:   0.6649
+desk:   0.5891
+curtain:   0.6692
+refrigerator:   0.5561
+shower curtain:   0.6301
+toilet:   0.9261
+sink:   0.6143
+bathtub:   0.8454
+otherfurniture:   0.4960
+val_loss=1.2188, val_miou=0.6994, val_oa=0.8924, val_macc=0.8035
+-------------------------------------------------------
+Epoch 34
+
+wall:   0.8377
+floor:   0.9634
+cabinet:   0.6093
+bed:   0.7892
+chair:   0.8764
+sofa:   0.7451
+table:   0.7175
+door:   0.6187
+window:   0.6019
+bookshelf:   0.7849
+picture:   0.3263
+counter:   0.3861
+desk:   0.6417
+curtain:   0.7159
+refrigerator:   0.5649
+shower curtain:   0.6737
+toilet:   0.9455
+sink:   0.6435
+bathtub:   0.8056
+otherfurniture:   0.5349
+val_loss=1.2344, val_miou=0.6891, val_oa=0.8905, val_macc=0.7962
+-------------------------------------------------------
+Epoch 35
+
+wall:   0.8285
+floor:   0.9621
+cabinet:   0.6176
+bed:   0.8068
+chair:   0.8961
+sofa:   0.8369
+table:   0.7070
+door:   0.5680
+window:   0.6200
+bookshelf:   0.7912
+picture:   0.3290
+counter:   0.6593
+desk:   0.6406
+curtain:   0.6954
+refrigerator:   0.6048
+shower curtain:   0.4966
+toilet:   0.9071
+sink:   0.6317
+bathtub:   0.8455
+otherfurniture:   0.5122
+val_loss=1.2336, val_miou=0.6978, val_oa=0.8927, val_macc=0.7866
+-------------------------------------------------------
+Epoch 36
+
+wall:   0.8342
+floor:   0.9643
+cabinet:   0.6265
+bed:   0.8108
+chair:   0.8966
+sofa:   0.7906
+table:   0.7122
+door:   0.5970
+window:   0.6010
+bookshelf:   0.7873
+picture:   0.3519
+counter:   0.6553
+desk:   0.6310
+curtain:   0.5942
+refrigerator:   0.6097
+shower curtain:   0.5785
+toilet:   0.9128
+sink:   0.6648
+bathtub:   0.8368
+otherfurniture:   0.4903
+val_loss=1.2204, val_miou=0.6973, val_oa=0.8923, val_macc=0.7941
+-------------------------------------------------------
+Epoch 37
+
+wall:   0.8354
+floor:   0.9608
+cabinet:   0.6301
+bed:   0.8056
+chair:   0.8984
+sofa:   0.8170
+table:   0.6970
+door:   0.6616
+window:   0.6275
+bookshelf:   0.7956
+picture:   0.3376
+counter:   0.6764
+desk:   0.6290
+curtain:   0.7269
+refrigerator:   0.6272
+shower curtain:   0.6139
+toilet:   0.9207
+sink:   0.6666
+bathtub:   0.8348
+otherfurniture:   0.5229
+val_loss=1.2199, val_miou=0.7143, val_oa=0.8967, val_macc=0.8072
+-------------------------------------------------------
+Epoch 38
+
+wall:   0.8456
+floor:   0.9627
+cabinet:   0.6344
+bed:   0.8104
+chair:   0.8852
+sofa:   0.8272
+table:   0.7288
+door:   0.6342
+window:   0.6523
+bookshelf:   0.7895
+picture:   0.3507
+counter:   0.6094
+desk:   0.6654
+curtain:   0.7389
+refrigerator:   0.5977
+shower curtain:   0.5859
+toilet:   0.9353
+sink:   0.6690
+bathtub:   0.8539
+otherfurniture:   0.5427
+val_loss=1.2121, val_miou=0.7160, val_oa=0.8996, val_macc=0.8115
+-------------------------------------------------------
+Epoch 39
+
+wall:   0.8335
+floor:   0.9635
+cabinet:   0.6292
+bed:   0.7955
+chair:   0.8879
+sofa:   0.8238
+table:   0.4726
+door:   0.6207
+window:   0.5948
+bookshelf:   0.7847
+picture:   0.3463
+counter:   0.6925
+desk:   0.4086
+curtain:   0.7328
+refrigerator:   0.6009
+shower curtain:   0.6840
+toilet:   0.8576
+sink:   0.6563
+bathtub:   0.8664
+otherfurniture:   0.5148
+val_loss=1.2808, val_miou=0.6883, val_oa=0.8812, val_macc=0.8091
+-------------------------------------------------------
+Epoch 40
+
+wall:   0.8385
+floor:   0.9623
+cabinet:   0.5767
+bed:   0.8237
+chair:   0.8925
+sofa:   0.7912
+table:   0.7023
+door:   0.6003
+window:   0.6160
+bookshelf:   0.7416
+picture:   0.3436
+counter:   0.5348
+desk:   0.6219
+curtain:   0.7310
+refrigerator:   0.5735
+shower curtain:   0.6252
+toilet:   0.9300
+sink:   0.6409
+bathtub:   0.8490
+otherfurniture:   0.4495
+val_loss=1.2355, val_miou=0.6922, val_oa=0.8893, val_macc=0.7964
+-------------------------------------------------------
+Epoch 41
+
+wall:   0.8427
+floor:   0.9613
+cabinet:   0.6298
+bed:   0.7638
+chair:   0.8770
+sofa:   0.7728
+table:   0.7359
+door:   0.6106
+window:   0.6342
+bookshelf:   0.8074
+picture:   0.3490
+counter:   0.6172
+desk:   0.6367
+curtain:   0.6731
+refrigerator:   0.6260
+shower curtain:   0.5033
+toilet:   0.9183
+sink:   0.6503
+bathtub:   0.8661
+otherfurniture:   0.5237
+val_loss=1.1915, val_miou=0.7000, val_oa=0.8951, val_macc=0.7915
+-------------------------------------------------------
+Epoch 42
+
+wall:   0.8385
+floor:   0.9624
+cabinet:   0.6065
+bed:   0.8197
+chair:   0.8865
+sofa:   0.8138
+table:   0.7220
+door:   0.5997
+window:   0.6541
+bookshelf:   0.7749
+picture:   0.3375
+counter:   0.6466
+desk:   0.6645
+curtain:   0.6747
+refrigerator:   0.6311
+shower curtain:   0.5285
+toilet:   0.9194
+sink:   0.6423
+bathtub:   0.8453
+otherfurniture:   0.5462
+val_loss=1.2080, val_miou=0.7057, val_oa=0.8957, val_macc=0.7993
+-------------------------------------------------------
+Epoch 43
+
+wall:   0.8447
+floor:   0.9623
+cabinet:   0.6193
+bed:   0.8071
+chair:   0.8879
+sofa:   0.8049
+table:   0.7149
+door:   0.6251
+window:   0.6478
+bookshelf:   0.7797
+picture:   0.3534
+counter:   0.6395
+desk:   0.6461
+curtain:   0.7385
+refrigerator:   0.6196
+shower curtain:   0.6370
+toilet:   0.9157
+sink:   0.6476
+bathtub:   0.8673
+otherfurniture:   0.5168
+val_loss=1.2151, val_miou=0.7138, val_oa=0.8979, val_macc=0.8068
+-------------------------------------------------------
+Epoch 44
+
+wall:   0.8385
+floor:   0.9621
+cabinet:   0.6182
+bed:   0.8004
+chair:   0.8949
+sofa:   0.8244
+table:   0.6678
+door:   0.6310
+window:   0.6171
+bookshelf:   0.7760
+picture:   0.2914
+counter:   0.6565
+desk:   0.5738
+curtain:   0.7396
+refrigerator:   0.6911
+shower curtain:   0.6886
+toilet:   0.9433
+sink:   0.6416
+bathtub:   0.8704
+otherfurniture:   0.5024
+val_loss=1.2643, val_miou=0.7115, val_oa=0.8918, val_macc=0.8236
+-------------------------------------------------------
+Epoch 45
+
+wall:   0.8498
+floor:   0.9637
+cabinet:   0.6383
+bed:   0.8130
+chair:   0.8828
+sofa:   0.7799
+table:   0.7498
+door:   0.6466
+window:   0.6532
+bookshelf:   0.7972
+picture:   0.3438
+counter:   0.6353
+desk:   0.6425
+curtain:   0.7438
+refrigerator:   0.5992
+shower curtain:   0.6640
+toilet:   0.9108
+sink:   0.6231
+bathtub:   0.8494
+otherfurniture:   0.5578
+val_loss=1.2280, val_miou=0.7172, val_oa=0.9009, val_macc=0.8189
+-------------------------------------------------------
+Epoch 46
+
+wall:   0.8453
+floor:   0.9644
+cabinet:   0.6187
+bed:   0.7957
+chair:   0.8997
+sofa:   0.8279
+table:   0.7219
+door:   0.6265
+window:   0.6448
+bookshelf:   0.7860
+picture:   0.3318
+counter:   0.6870
+desk:   0.6446
+curtain:   0.7422
+refrigerator:   0.6085
+shower curtain:   0.6154
+toilet:   0.8348
+sink:   0.6596
+bathtub:   0.8615
+otherfurniture:   0.4123
+val_loss=1.2104, val_miou=0.7064, val_oa=0.8963, val_macc=0.8063
+-------------------------------------------------------
+Epoch 47
+
+wall:   0.8473
+floor:   0.9631
+cabinet:   0.6353
+bed:   0.8034
+chair:   0.9015
+sofa:   0.8277
+table:   0.7537
+door:   0.6316
+window:   0.6315
+bookshelf:   0.7750
+picture:   0.3448
+counter:   0.6668
+desk:   0.6758
+curtain:   0.7142
+refrigerator:   0.5821
+shower curtain:   0.6610
+toilet:   0.9424
+sink:   0.6540
+bathtub:   0.8811
+otherfurniture:   0.5895
+val_loss=1.1787, val_miou=0.7241, val_oa=0.9023, val_macc=0.8148
+-------------------------------------------------------
+Epoch 48
+
+wall:   0.8501
+floor:   0.9626
+cabinet:   0.6335
+bed:   0.8043
+chair:   0.8918
+sofa:   0.8124
+table:   0.7189
+door:   0.6305
+window:   0.6463
+bookshelf:   0.8012
+picture:   0.3579
+counter:   0.6713
+desk:   0.6215
+curtain:   0.7188
+refrigerator:   0.6665
+shower curtain:   0.5938
+toilet:   0.9036
+sink:   0.6455
+bathtub:   0.8680
+otherfurniture:   0.5521
+val_loss=1.2052, val_miou=0.7175, val_oa=0.9004, val_macc=0.8158
+-------------------------------------------------------
+Epoch 49
+
+wall:   0.8482
+floor:   0.9639
+cabinet:   0.6338
+bed:   0.8287
+chair:   0.8908
+sofa:   0.8253
+table:   0.7577
+door:   0.6246
+window:   0.6372
+bookshelf:   0.8040
+picture:   0.3679
+counter:   0.6683
+desk:   0.6612
+curtain:   0.7723
+refrigerator:   0.6032
+shower curtain:   0.6639
+toilet:   0.9374
+sink:   0.6562
+bathtub:   0.8875
+otherfurniture:   0.5541
+val_loss=1.2238, val_miou=0.7293, val_oa=0.9020, val_macc=0.8243
+-------------------------------------------------------
+Epoch 50
+
+wall:   0.8525
+floor:   0.9633
+cabinet:   0.6326
+bed:   0.7870
+chair:   0.9073
+sofa:   0.8262
+table:   0.7284
+door:   0.6516
+window:   0.6338
+bookshelf:   0.7984
+picture:   0.3269
+counter:   0.6488
+desk:   0.6700
+curtain:   0.7340
+refrigerator:   0.6072
+shower curtain:   0.6712
+toilet:   0.9344
+sink:   0.6421
+bathtub:   0.8794
+otherfurniture:   0.5389
+val_loss=1.2149, val_miou=0.7217, val_oa=0.9022, val_macc=0.8142
+-------------------------------------------------------
+Epoch 51
+
+wall:   0.8324
+floor:   0.9557
+cabinet:   0.6196
+bed:   0.7743
+chair:   0.8736
+sofa:   0.7931
+table:   0.6923
+door:   0.6212
+window:   0.6290
+bookshelf:   0.7398
+picture:   0.3276
+counter:   0.5619
+desk:   0.6036
+curtain:   0.7110
+refrigerator:   0.5825
+shower curtain:   0.5948
+toilet:   0.9360
+sink:   0.6306
+bathtub:   0.8612
+otherfurniture:   0.4964
+val_loss=1.2236, val_miou=0.6918, val_oa=0.8892, val_macc=0.7757
+-------------------------------------------------------
+Epoch 52
+
+wall:   0.8447
+floor:   0.9623
+cabinet:   0.6274
+bed:   0.8232
+chair:   0.8930
+sofa:   0.7857
+table:   0.7334
+door:   0.6422
+window:   0.6441
+bookshelf:   0.7789
+picture:   0.3335
+counter:   0.6422
+desk:   0.6767
+curtain:   0.7320
+refrigerator:   0.6361
+shower curtain:   0.7003
+toilet:   0.9363
+sink:   0.6594
+bathtub:   0.8798
+otherfurniture:   0.5364
+val_loss=1.2026, val_miou=0.7234, val_oa=0.9001, val_macc=0.8151
+-------------------------------------------------------
+Epoch 53
+
+wall:   0.8445
+floor:   0.9639
+cabinet:   0.6751
+bed:   0.8398
+chair:   0.9080
+sofa:   0.8484
+table:   0.7199
+door:   0.6381
+window:   0.6269
+bookshelf:   0.7869
+picture:   0.3329
+counter:   0.6966
+desk:   0.6429
+curtain:   0.7282
+refrigerator:   0.6199
+shower curtain:   0.6263
+toilet:   0.9340
+sink:   0.6638
+bathtub:   0.8675
+otherfurniture:   0.5071
+val_loss=1.2169, val_miou=0.7235, val_oa=0.9003, val_macc=0.8176
+-------------------------------------------------------
+Epoch 54
+
+wall:   0.8462
+floor:   0.9634
+cabinet:   0.6463
+bed:   0.8009
+chair:   0.8973
+sofa:   0.8327
+table:   0.7221
+door:   0.6247
+window:   0.6453
+bookshelf:   0.7927
+picture:   0.3432
+counter:   0.6734
+desk:   0.6302
+curtain:   0.6813
+refrigerator:   0.6512
+shower curtain:   0.6267
+toilet:   0.9462
+sink:   0.6413
+bathtub:   0.8415
+otherfurniture:   0.5585
+val_loss=1.2364, val_miou=0.7182, val_oa=0.8995, val_macc=0.8177
+-------------------------------------------------------
+Epoch 55
+
+wall:   0.8430
+floor:   0.9614
+cabinet:   0.6398
+bed:   0.7971
+chair:   0.9037
+sofa:   0.8277
+table:   0.7064
+door:   0.6519
+window:   0.6477
+bookshelf:   0.8004
+picture:   0.3404
+counter:   0.6861
+desk:   0.5997
+curtain:   0.7424
+refrigerator:   0.6689
+shower curtain:   0.6266
+toilet:   0.9250
+sink:   0.6707
+bathtub:   0.8433
+otherfurniture:   0.5435
+val_loss=1.2196, val_miou=0.7213, val_oa=0.8992, val_macc=0.8189
+-------------------------------------------------------
+Epoch 56
+
+wall:   0.8467
+floor:   0.9636
+cabinet:   0.6150
+bed:   0.8043
+chair:   0.8843
+sofa:   0.7780
+table:   0.7333
+door:   0.6450
+window:   0.6403
+bookshelf:   0.7970
+picture:   0.3565
+counter:   0.6925
+desk:   0.5967
+curtain:   0.6891
+refrigerator:   0.6463
+shower curtain:   0.6480
+toilet:   0.9206
+sink:   0.6404
+bathtub:   0.8720
+otherfurniture:   0.5418
+val_loss=1.2407, val_miou=0.7156, val_oa=0.8975, val_macc=0.8147
+-------------------------------------------------------
+Epoch 57
+
+wall:   0.8505
+floor:   0.9634
+cabinet:   0.6374
+bed:   0.7921
+chair:   0.8989
+sofa:   0.8426
+table:   0.7186
+door:   0.6262
+window:   0.6595
+bookshelf:   0.7317
+picture:   0.3399
+counter:   0.6892
+desk:   0.6125
+curtain:   0.7313
+refrigerator:   0.6153
+shower curtain:   0.6641
+toilet:   0.9401
+sink:   0.6668
+bathtub:   0.8423
+otherfurniture:   0.5298
+val_loss=1.2084, val_miou=0.7176, val_oa=0.8991, val_macc=0.8162
+-------------------------------------------------------
+Epoch 58
+
+wall:   0.8271
+floor:   0.9600
+cabinet:   0.6507
+bed:   0.7971
+chair:   0.8595
+sofa:   0.7467
+table:   0.7294
+door:   0.5693
+window:   0.6167
+bookshelf:   0.8223
+picture:   0.3284
+counter:   0.6782
+desk:   0.6366
+curtain:   0.7037
+refrigerator:   0.5768
+shower curtain:   0.6595
+toilet:   0.9213
+sink:   0.6456
+bathtub:   0.8158
+otherfurniture:   0.4793
+val_loss=1.2399, val_miou=0.7012, val_oa=0.8894, val_macc=0.8033
+-------------------------------------------------------
+Epoch 59
+
+wall:   0.8478
+floor:   0.9614
+cabinet:   0.6159
+bed:   0.7853
+chair:   0.8924
+sofa:   0.8231
+table:   0.7177
+door:   0.6466
+window:   0.6385
+bookshelf:   0.8196
+picture:   0.3686
+counter:   0.6390
+desk:   0.6201
+curtain:   0.7496
+refrigerator:   0.6842
+shower curtain:   0.5365
+toilet:   0.9320
+sink:   0.6705
+bathtub:   0.8705
+otherfurniture:   0.5118
+val_loss=1.2044, val_miou=0.7166, val_oa=0.8989, val_macc=0.8084
+-------------------------------------------------------
+Epoch 60
+
+wall:   0.8478
+floor:   0.9601
+cabinet:   0.6215
+bed:   0.7950
+chair:   0.8923
+sofa:   0.8057
+table:   0.7335
+door:   0.6183
+window:   0.6485
+bookshelf:   0.8082
+picture:   0.3325
+counter:   0.6463
+desk:   0.6763
+curtain:   0.7260
+refrigerator:   0.5856
+shower curtain:   0.6176
+toilet:   0.9312
+sink:   0.6535
+bathtub:   0.8554
+otherfurniture:   0.5521
+val_loss=1.1973, val_miou=0.7154, val_oa=0.8996, val_macc=0.8027
+-------------------------------------------------------
+Epoch 61
+
+wall:   0.8329
+floor:   0.9620
+cabinet:   0.5976
+bed:   0.7726
+chair:   0.8812
+sofa:   0.7990
+table:   0.7228
+door:   0.5919
+window:   0.6157
+bookshelf:   0.7684
+picture:   0.3085
+counter:   0.6423
+desk:   0.6424
+curtain:   0.6400
+refrigerator:   0.5756
+shower curtain:   0.3927
+toilet:   0.9280
+sink:   0.6233
+bathtub:   0.8751
+otherfurniture:   0.4401
+val_loss=1.2418, val_miou=0.6806, val_oa=0.8883, val_macc=0.7667
+-------------------------------------------------------
+Epoch 62
+
+wall:   0.8466
+floor:   0.9628
+cabinet:   0.6220
+bed:   0.8008
+chair:   0.8916
+sofa:   0.8001
+table:   0.7507
+door:   0.6288
+window:   0.6326
+bookshelf:   0.7877
+picture:   0.3450
+counter:   0.6691
+desk:   0.6933
+curtain:   0.7465
+refrigerator:   0.6710
+shower curtain:   0.6544
+toilet:   0.9410
+sink:   0.6651
+bathtub:   0.8616
+otherfurniture:   0.5283
+val_loss=1.2498, val_miou=0.7249, val_oa=0.8993, val_macc=0.8243
+-------------------------------------------------------
+Epoch 63
+
+wall:   0.8473
+floor:   0.9624
+cabinet:   0.6251
+bed:   0.7979
+chair:   0.9026
+sofa:   0.8455
+table:   0.7298
+door:   0.6471
+window:   0.6324
+bookshelf:   0.8176
+picture:   0.3390
+counter:   0.6522
+desk:   0.6671
+curtain:   0.7222
+refrigerator:   0.6180
+shower curtain:   0.5576
+toilet:   0.9378
+sink:   0.6662
+bathtub:   0.8700
+otherfurniture:   0.5565
+val_loss=1.2309, val_miou=0.7197, val_oa=0.9014, val_macc=0.8107
+-------------------------------------------------------
+Epoch 64
+
+wall:   0.8397
+floor:   0.9621
+cabinet:   0.6353
+bed:   0.7850
+chair:   0.8921
+sofa:   0.8170
+table:   0.7567
+door:   0.6463
+window:   0.6189
+bookshelf:   0.7878
+picture:   0.3127
+counter:   0.6336
+desk:   0.7049
+curtain:   0.7021
+refrigerator:   0.6006
+shower curtain:   0.6080
+toilet:   0.9405
+sink:   0.6182
+bathtub:   0.8206
+otherfurniture:   0.4893
+val_loss=1.2197, val_miou=0.7086, val_oa=0.8974, val_macc=0.8002
+-------------------------------------------------------
+Epoch 65
+
+wall:   0.8450
+floor:   0.9615
+cabinet:   0.6512
+bed:   0.8141
+chair:   0.8996
+sofa:   0.8205
+table:   0.6971
+door:   0.6378
+window:   0.6063
+bookshelf:   0.7836
+picture:   0.3551
+counter:   0.6638
+desk:   0.6235
+curtain:   0.7253
+refrigerator:   0.6326
+shower curtain:   0.6383
+toilet:   0.9158
+sink:   0.5988
+bathtub:   0.8826
+otherfurniture:   0.5404
+val_loss=1.2292, val_miou=0.7146, val_oa=0.8981, val_macc=0.8135
+-------------------------------------------------------
+Epoch 66
+
+wall:   0.8391
+floor:   0.9624
+cabinet:   0.6379
+bed:   0.7976
+chair:   0.8870
+sofa:   0.7372
+table:   0.7096
+door:   0.5979
+window:   0.6331
+bookshelf:   0.8054
+picture:   0.3322
+counter:   0.6331
+desk:   0.6334
+curtain:   0.7169
+refrigerator:   0.6395
+shower curtain:   0.5873
+toilet:   0.9171
+sink:   0.6424
+bathtub:   0.8677
+otherfurniture:   0.4860
+val_loss=1.2229, val_miou=0.7031, val_oa=0.8937, val_macc=0.8043
+-------------------------------------------------------
+Epoch 67
+
+wall:   0.8525
+floor:   0.9625
+cabinet:   0.6434
+bed:   0.7979
+chair:   0.8963
+sofa:   0.8102
+table:   0.7074
+door:   0.6492
+window:   0.6402
+bookshelf:   0.8046
+picture:   0.3521
+counter:   0.7013
+desk:   0.6317
+curtain:   0.7556
+refrigerator:   0.6405
+shower curtain:   0.6504
+toilet:   0.9401
+sink:   0.6403
+bathtub:   0.8621
+otherfurniture:   0.5492
+val_loss=1.2469, val_miou=0.7244, val_oa=0.9017, val_macc=0.8208
+-------------------------------------------------------
+Epoch 68
+
+wall:   0.8416
+floor:   0.9632
+cabinet:   0.6313
+bed:   0.7866
+chair:   0.9037
+sofa:   0.8113
+table:   0.7290
+door:   0.5790
+window:   0.6301
+bookshelf:   0.8044
+picture:   0.2929
+counter:   0.6338
+desk:   0.6600
+curtain:   0.6772
+refrigerator:   0.5942
+shower curtain:   0.5672
+toilet:   0.9308
+sink:   0.6268
+bathtub:   0.8560
+otherfurniture:   0.5547
+val_loss=1.2454, val_miou=0.7037, val_oa=0.8973, val_macc=0.7942
+-------------------------------------------------------
+Epoch 69
+
+wall:   0.8260
+floor:   0.9578
+cabinet:   0.6205
+bed:   0.7680
+chair:   0.8775
+sofa:   0.7914
+table:   0.7117
+door:   0.6183
+window:   0.6129
+bookshelf:   0.7796
+picture:   0.3186
+counter:   0.6327
+desk:   0.6460
+curtain:   0.6701
+refrigerator:   0.5212
+shower curtain:   0.6771
+toilet:   0.9274
+sink:   0.6331
+bathtub:   0.7984
+otherfurniture:   0.5302
+val_loss=1.2314, val_miou=0.6959, val_oa=0.8909, val_macc=0.7848
+-------------------------------------------------------
+Epoch 70
+
+wall:   0.8607
+floor:   0.9633
+cabinet:   0.6714
+bed:   0.8128
+chair:   0.9052
+sofa:   0.8440
+table:   0.7349
+door:   0.6750
+window:   0.6797
+bookshelf:   0.8061
+picture:   0.3745
+counter:   0.6705
+desk:   0.6700
+curtain:   0.7577
+refrigerator:   0.6375
+shower curtain:   0.6436
+toilet:   0.9378
+sink:   0.6688
+bathtub:   0.8739
+otherfurniture:   0.6006
+val_loss=1.2065, val_miou=0.7394, val_oa=0.9100, val_macc=0.8238
+-------------------------------------------------------
+Epoch 71
+
+wall:   0.8620
+floor:   0.9633
+cabinet:   0.6811
+bed:   0.8045
+chair:   0.9038
+sofa:   0.8321
+table:   0.7433
+door:   0.6751
+window:   0.6792
+bookshelf:   0.8075
+picture:   0.3661
+counter:   0.6700
+desk:   0.6819
+curtain:   0.7617
+refrigerator:   0.6455
+shower curtain:   0.6604
+toilet:   0.9330
+sink:   0.6778
+bathtub:   0.8602
+otherfurniture:   0.6064
+val_loss=1.2122, val_miou=0.7407, val_oa=0.9107, val_macc=0.8289
+-------------------------------------------------------
+Epoch 72
+
+wall:   0.8634
+floor:   0.9634
+cabinet:   0.6769
+bed:   0.8147
+chair:   0.9092
+sofa:   0.8354
+table:   0.7487
+door:   0.6751
+window:   0.6766
+bookshelf:   0.8080
+picture:   0.3510
+counter:   0.6791
+desk:   0.6834
+curtain:   0.7676
+refrigerator:   0.6716
+shower curtain:   0.6438
+toilet:   0.9382
+sink:   0.6752
+bathtub:   0.8811
+otherfurniture:   0.6105
+val_loss=1.2092, val_miou=0.7436, val_oa=0.9116, val_macc=0.8285
+-------------------------------------------------------
+Epoch 73
+
+wall:   0.8619
+floor:   0.9630
+cabinet:   0.6811
+bed:   0.8101
+chair:   0.9062
+sofa:   0.8282
+table:   0.7592
+door:   0.6766
+window:   0.6805
+bookshelf:   0.8202
+picture:   0.3663
+counter:   0.6731
+desk:   0.7025
+curtain:   0.7685
+refrigerator:   0.6664
+shower curtain:   0.6642
+toilet:   0.9333
+sink:   0.6753
+bathtub:   0.8620
+otherfurniture:   0.6126
+val_loss=1.2097, val_miou=0.7456, val_oa=0.9121, val_macc=0.8312
+-------------------------------------------------------
+Epoch 74
+
+wall:   0.8603
+floor:   0.9627
+cabinet:   0.6654
+bed:   0.8038
+chair:   0.9053
+sofa:   0.8224
+table:   0.7535
+door:   0.6590
+window:   0.6689
+bookshelf:   0.8156
+picture:   0.3385
+counter:   0.6770
+desk:   0.6848
+curtain:   0.7518
+refrigerator:   0.6706
+shower curtain:   0.6457
+toilet:   0.9373
+sink:   0.6661
+bathtub:   0.8476
+otherfurniture:   0.6107
+val_loss=1.2298, val_miou=0.7373, val_oa=0.9096, val_macc=0.8223
+-------------------------------------------------------
+Epoch 75
+
+wall:   0.8626
+floor:   0.9627
+cabinet:   0.6847
+bed:   0.8066
+chair:   0.9061
+sofa:   0.8282
+table:   0.7524
+door:   0.6721
+window:   0.6719
+bookshelf:   0.8211
+picture:   0.3749
+counter:   0.6828
+desk:   0.6936
+curtain:   0.7588
+refrigerator:   0.6726
+shower curtain:   0.6600
+toilet:   0.9402
+sink:   0.6733
+bathtub:   0.8676
+otherfurniture:   0.6213
+val_loss=1.1974, val_miou=0.7457, val_oa=0.9120, val_macc=0.8280
+-------------------------------------------------------
+Epoch 76
+
+wall:   0.8635
+floor:   0.9634
+cabinet:   0.6763
+bed:   0.8139
+chair:   0.9073
+sofa:   0.8243
+table:   0.7495
+door:   0.6753
+window:   0.6817
+bookshelf:   0.8175
+picture:   0.3576
+counter:   0.6757
+desk:   0.6930
+curtain:   0.7687
+refrigerator:   0.6918
+shower curtain:   0.6823
+toilet:   0.9435
+sink:   0.6790
+bathtub:   0.8605
+otherfurniture:   0.6136
+val_loss=1.2048, val_miou=0.7469, val_oa=0.9122, val_macc=0.8315
+-------------------------------------------------------
+Epoch 77
+
+wall:   0.8641
+floor:   0.9637
+cabinet:   0.6786
+bed:   0.8071
+chair:   0.9067
+sofa:   0.8356
+table:   0.7641
+door:   0.6782
+window:   0.6737
+bookshelf:   0.8186
+picture:   0.3478
+counter:   0.6835
+desk:   0.6993
+curtain:   0.7692
+refrigerator:   0.6995
+shower curtain:   0.6820
+toilet:   0.9427
+sink:   0.6864
+bathtub:   0.8703
+otherfurniture:   0.6097
+val_loss=1.1985, val_miou=0.7490, val_oa=0.9128, val_macc=0.8313
+-------------------------------------------------------
+Epoch 78
+
+wall:   0.8620
+floor:   0.9631
+cabinet:   0.6852
+bed:   0.8124
+chair:   0.9049
+sofa:   0.8299
+table:   0.7589
+door:   0.6751
+window:   0.6672
+bookshelf:   0.8218
+picture:   0.3624
+counter:   0.6803
+desk:   0.7056
+curtain:   0.7501
+refrigerator:   0.6914
+shower curtain:   0.6853
+toilet:   0.9392
+sink:   0.6660
+bathtub:   0.8576
+otherfurniture:   0.6102
+val_loss=1.2177, val_miou=0.7464, val_oa=0.9122, val_macc=0.8274
+-------------------------------------------------------
+Epoch 79
+
+wall:   0.8616
+floor:   0.9634
+cabinet:   0.6742
+bed:   0.8014
+chair:   0.9060
+sofa:   0.8247
+table:   0.7545
+door:   0.6711
+window:   0.6641
+bookshelf:   0.8222
+picture:   0.3691
+counter:   0.6574
+desk:   0.6961
+curtain:   0.7589
+refrigerator:   0.6980
+shower curtain:   0.6608
+toilet:   0.9453
+sink:   0.6750
+bathtub:   0.8748
+otherfurniture:   0.6039
+val_loss=1.2015, val_miou=0.7441, val_oa=0.9111, val_macc=0.8238
+-------------------------------------------------------
+Epoch 80
+
+wall:   0.8617
+floor:   0.9637
+cabinet:   0.6760
+bed:   0.7987
+chair:   0.9059
+sofa:   0.8215
+table:   0.7563
+door:   0.6611
+window:   0.6641
+bookshelf:   0.8285
+picture:   0.3596
+counter:   0.6627
+desk:   0.7013
+curtain:   0.7453
+refrigerator:   0.6881
+shower curtain:   0.6714
+toilet:   0.9323
+sink:   0.6694
+bathtub:   0.8599
+otherfurniture:   0.6106
+val_loss=1.2204, val_miou=0.7419, val_oa=0.9108, val_macc=0.8268
+-------------------------------------------------------
+Epoch 81
+
+wall:   0.8631
+floor:   0.9633
+cabinet:   0.6752
+bed:   0.8001
+chair:   0.9061
+sofa:   0.8292
+table:   0.7534
+door:   0.6750
+window:   0.6684
+bookshelf:   0.8167
+picture:   0.3598
+counter:   0.6711
+desk:   0.6993
+curtain:   0.7448
+refrigerator:   0.6885
+shower curtain:   0.6823
+toilet:   0.9291
+sink:   0.6682
+bathtub:   0.8739
+otherfurniture:   0.6042
+val_loss=1.2142, val_miou=0.7436, val_oa=0.9113, val_macc=0.8251
+-------------------------------------------------------
+Epoch 82
+
+wall:   0.8629
+floor:   0.9629
+cabinet:   0.6820
+bed:   0.7981
+chair:   0.9095
+sofa:   0.8401
+table:   0.7594
+door:   0.6765
+window:   0.6783
+bookshelf:   0.8256
+picture:   0.3439
+counter:   0.6818
+desk:   0.6986
+curtain:   0.7579
+refrigerator:   0.7097
+shower curtain:   0.6525
+toilet:   0.9408
+sink:   0.6590
+bathtub:   0.8577
+otherfurniture:   0.5995
+val_loss=1.2029, val_miou=0.7448, val_oa=0.9123, val_macc=0.8240
+-------------------------------------------------------
+Epoch 83
+
+wall:   0.8624
+floor:   0.9625
+cabinet:   0.6784
+bed:   0.8077
+chair:   0.9097
+sofa:   0.8322
+table:   0.7558
+door:   0.6768
+window:   0.6659
+bookshelf:   0.8224
+picture:   0.3668
+counter:   0.6726
+desk:   0.6906
+curtain:   0.7560
+refrigerator:   0.6884
+shower curtain:   0.6520
+toilet:   0.9351
+sink:   0.6561
+bathtub:   0.8623
+otherfurniture:   0.6084
+val_loss=1.2005, val_miou=0.7431, val_oa=0.9117, val_macc=0.8251
+-------------------------------------------------------
+Epoch 84
+
+wall:   0.8599
+floor:   0.9632
+cabinet:   0.6831
+bed:   0.8037
+chair:   0.9061
+sofa:   0.8253
+table:   0.7617
+door:   0.6863
+window:   0.6756
+bookshelf:   0.8305
+picture:   0.3567
+counter:   0.6659
+desk:   0.7043
+curtain:   0.7556
+refrigerator:   0.6945
+shower curtain:   0.6651
+toilet:   0.9350
+sink:   0.6604
+bathtub:   0.8594
+otherfurniture:   0.6138
+val_loss=1.2048, val_miou=0.7453, val_oa=0.9122, val_macc=0.8273
+-------------------------------------------------------
+Epoch 85
+
+wall:   0.8608
+floor:   0.9628
+cabinet:   0.6724
+bed:   0.8095
+chair:   0.9109
+sofa:   0.8347
+table:   0.7499
+door:   0.6815
+window:   0.6756
+bookshelf:   0.8248
+picture:   0.3485
+counter:   0.6634
+desk:   0.6925
+curtain:   0.7527
+refrigerator:   0.6857
+shower curtain:   0.6486
+toilet:   0.9389
+sink:   0.6663
+bathtub:   0.8555
+otherfurniture:   0.6069
+val_loss=1.2104, val_miou=0.7421, val_oa=0.9115, val_macc=0.8256
+-------------------------------------------------------
+Epoch 86
+
+wall:   0.8608
+floor:   0.9636
+cabinet:   0.6665
+bed:   0.8064
+chair:   0.9024
+sofa:   0.8106
+table:   0.7450
+door:   0.6843
+window:   0.6799
+bookshelf:   0.8249
+picture:   0.3624
+counter:   0.6750
+desk:   0.6888
+curtain:   0.7526
+refrigerator:   0.6929
+shower curtain:   0.6391
+toilet:   0.9366
+sink:   0.6587
+bathtub:   0.8477
+otherfurniture:   0.5808
+val_loss=1.2176, val_miou=0.7389, val_oa=0.9100, val_macc=0.8249
+-------------------------------------------------------
+Epoch 87
+
+wall:   0.8631
+floor:   0.9629
+cabinet:   0.6713
+bed:   0.8035
+chair:   0.9088
+sofa:   0.8315
+table:   0.7494
+door:   0.6848
+window:   0.6739
+bookshelf:   0.8251
+picture:   0.3461
+counter:   0.6556
+desk:   0.6893
+curtain:   0.7612
+refrigerator:   0.6893
+shower curtain:   0.6899
+toilet:   0.9293
+sink:   0.6730
+bathtub:   0.8560
+otherfurniture:   0.6010
+val_loss=1.2149, val_miou=0.7432, val_oa=0.9116, val_macc=0.8283
+-------------------------------------------------------
+Epoch 88
+
+wall:   0.8615
+floor:   0.9631
+cabinet:   0.6775
+bed:   0.8102
+chair:   0.9077
+sofa:   0.8394
+table:   0.7485
+door:   0.6728
+window:   0.6750
+bookshelf:   0.8285
+picture:   0.3652
+counter:   0.6667
+desk:   0.6907
+curtain:   0.7542
+refrigerator:   0.6830
+shower curtain:   0.6540
+toilet:   0.9317
+sink:   0.6626
+bathtub:   0.8736
+otherfurniture:   0.6005
+val_loss=1.2114, val_miou=0.7433, val_oa=0.9113, val_macc=0.8266
+-------------------------------------------------------
+Epoch 89
+
+wall:   0.8618
+floor:   0.9627
+cabinet:   0.6787
+bed:   0.8047
+chair:   0.9109
+sofa:   0.8412
+table:   0.7483
+door:   0.6772
+window:   0.6616
+bookshelf:   0.8228
+picture:   0.3671
+counter:   0.6673
+desk:   0.6941
+curtain:   0.7452
+refrigerator:   0.6901
+shower curtain:   0.6269
+toilet:   0.9357
+sink:   0.6667
+bathtub:   0.8551
+otherfurniture:   0.6062
+val_loss=1.2072, val_miou=0.7412, val_oa=0.9114, val_macc=0.8214
+-------------------------------------------------------
+Epoch 90
+
+wall:   0.8609
+floor:   0.9631
+cabinet:   0.6806
+bed:   0.8053
+chair:   0.9078
+sofa:   0.8309
+table:   0.7534
+door:   0.6776
+window:   0.6683
+bookshelf:   0.8253
+picture:   0.3606
+counter:   0.6687
+desk:   0.6964
+curtain:   0.7484
+refrigerator:   0.6945
+shower curtain:   0.6565
+toilet:   0.9370
+sink:   0.6588
+bathtub:   0.8819
+otherfurniture:   0.6155
+val_loss=1.2036, val_miou=0.7446, val_oa=0.9118, val_macc=0.8254
+-------------------------------------------------------
+Epoch 91
+
+wall:   0.8604
+floor:   0.9633
+cabinet:   0.6759
+bed:   0.8076
+chair:   0.9097
+sofa:   0.8362
+table:   0.7582
+door:   0.6773
+window:   0.6786
+bookshelf:   0.8245
+picture:   0.3562
+counter:   0.6710
+desk:   0.7018
+curtain:   0.7517
+refrigerator:   0.6823
+shower curtain:   0.6550
+toilet:   0.9376
+sink:   0.6630
+bathtub:   0.8714
+otherfurniture:   0.6143
+val_loss=1.2083, val_miou=0.7448, val_oa=0.9121, val_macc=0.8247
+-------------------------------------------------------
+Epoch 92
+
+wall:   0.8619
+floor:   0.9633
+cabinet:   0.6789
+bed:   0.8047
+chair:   0.9076
+sofa:   0.8313
+table:   0.7561
+door:   0.6816
+window:   0.6751
+bookshelf:   0.8247
+picture:   0.3751
+counter:   0.6728
+desk:   0.6974
+curtain:   0.7486
+refrigerator:   0.6910
+shower curtain:   0.6501
+toilet:   0.9394
+sink:   0.6661
+bathtub:   0.8601
+otherfurniture:   0.6102
+val_loss=1.2077, val_miou=0.7448, val_oa=0.9122, val_macc=0.8250
+-------------------------------------------------------
+Epoch 93
+
+wall:   0.8603
+floor:   0.9633
+cabinet:   0.6774
+bed:   0.8055
+chair:   0.9063
+sofa:   0.8238
+table:   0.7456
+door:   0.6779
+window:   0.6693
+bookshelf:   0.8230
+picture:   0.3610
+counter:   0.6625
+desk:   0.6965
+curtain:   0.7511
+refrigerator:   0.6788
+shower curtain:   0.6459
+toilet:   0.9399
+sink:   0.6745
+bathtub:   0.8704
+otherfurniture:   0.6053
+val_loss=1.2120, val_miou=0.7419, val_oa=0.9108, val_macc=0.8238
+-------------------------------------------------------
+Epoch 94
+
+wall:   0.8622
+floor:   0.9642
+cabinet:   0.6700
+bed:   0.8015
+chair:   0.9079
+sofa:   0.8319
+table:   0.7476
+door:   0.6827
+window:   0.6807
+bookshelf:   0.8280
+picture:   0.3602
+counter:   0.6873
+desk:   0.6850
+curtain:   0.7578
+refrigerator:   0.6847
+shower curtain:   0.6569
+toilet:   0.9292
+sink:   0.6729
+bathtub:   0.8629
+otherfurniture:   0.6062
+val_loss=1.2182, val_miou=0.7440, val_oa=0.9117, val_macc=0.8269
+-------------------------------------------------------
+Epoch 95
+
+wall:   0.8604
+floor:   0.9631
+cabinet:   0.6761
+bed:   0.8073
+chair:   0.9041
+sofa:   0.8211
+table:   0.7416
+door:   0.6772
+window:   0.6667
+bookshelf:   0.8252
+picture:   0.3657
+counter:   0.6740
+desk:   0.6780
+curtain:   0.7490
+refrigerator:   0.6894
+shower curtain:   0.6596
+toilet:   0.9346
+sink:   0.6623
+bathtub:   0.8676
+otherfurniture:   0.5973
+val_loss=1.2101, val_miou=0.7410, val_oa=0.9103, val_macc=0.8235
+-------------------------------------------------------
+Epoch 96
+
+wall:   0.8633
+floor:   0.9632
+cabinet:   0.6726
+bed:   0.8024
+chair:   0.9079
+sofa:   0.8252
+table:   0.7498
+door:   0.6829
+window:   0.6810
+bookshelf:   0.8181
+picture:   0.3689
+counter:   0.6635
+desk:   0.6971
+curtain:   0.7508
+refrigerator:   0.6777
+shower curtain:   0.6760
+toilet:   0.9328
+sink:   0.6695
+bathtub:   0.8597
+otherfurniture:   0.6007
+val_loss=1.2202, val_miou=0.7432, val_oa=0.9116, val_macc=0.8273
+-------------------------------------------------------
+Epoch 97
+
+wall:   0.8619
+floor:   0.9633
+cabinet:   0.6707
+bed:   0.8076
+chair:   0.9094
+sofa:   0.8309
+table:   0.7459
+door:   0.6826
+window:   0.6718
+bookshelf:   0.8213
+picture:   0.3593
+counter:   0.6637
+desk:   0.6891
+curtain:   0.7542
+refrigerator:   0.6876
+shower curtain:   0.6575
+toilet:   0.9385
+sink:   0.6701
+bathtub:   0.8569
+otherfurniture:   0.5972
+val_loss=1.2204, val_miou=0.7420, val_oa=0.9111, val_macc=0.8256
+-------------------------------------------------------
+Epoch 98
+
+wall:   0.8623
+floor:   0.9635
+cabinet:   0.6779
+bed:   0.8098
+chair:   0.9074
+sofa:   0.8292
+table:   0.7499
+door:   0.6821
+window:   0.6725
+bookshelf:   0.8211
+picture:   0.3713
+counter:   0.6630
+desk:   0.6963
+curtain:   0.7540
+refrigerator:   0.6948
+shower curtain:   0.6691
+toilet:   0.9343
+sink:   0.6708
+bathtub:   0.8491
+otherfurniture:   0.6029
+val_loss=1.2178, val_miou=0.7441, val_oa=0.9118, val_macc=0.8284
+-------------------------------------------------------
+Epoch 99
+
+wall:   0.8635
+floor:   0.9634
+cabinet:   0.6769
+bed:   0.8087
+chair:   0.9050
+sofa:   0.8170
+table:   0.7509
+door:   0.6760
+window:   0.6724
+bookshelf:   0.8221
+picture:   0.3764
+counter:   0.6673
+desk:   0.6978
+curtain:   0.7517
+refrigerator:   0.6993
+shower curtain:   0.6540
+toilet:   0.9347
+sink:   0.6721
+bathtub:   0.8629
+otherfurniture:   0.6031
+val_loss=1.2204, val_miou=0.7438, val_oa=0.9115, val_macc=0.8279
+-------------------------------------------------------
+wall:   0.8570
+floor:   0.9551
+cabinet:   0.6721
+bed:   0.8009
+chair:   0.9037
+sofa:   0.8262
+table:   0.7615
+door:   0.6768
+window:   0.6809
+bookshelf:   0.8179
+picture:   0.3543
+counter:   0.6747
+desk:   0.7055
+curtain:   0.7629
+refrigerator:   0.6898
+shower curtain:   0.6857
+toilet:   0.9372
+sink:   0.6839
+bathtub:   0.8603
+otherfurniture:   0.6071
+test_loss=1.1828, test_miou=0.7457, test_oa=0.9072, test_macc=0.8296
+-------------------------------------------------------
+wall:   0.8577
+floor:   0.9553
+cabinet:   0.6766
+bed:   0.8046
+chair:   0.9048
+sofa:   0.8305
+table:   0.7638
+door:   0.6756
+window:   0.6844
+bookshelf:   0.8194
+picture:   0.3554
+counter:   0.6773
+desk:   0.7068
+curtain:   0.7675
+refrigerator:   0.6956
+shower curtain:   0.6830
+toilet:   0.9411
+sink:   0.6874
+bathtub:   0.8574
+otherfurniture:   0.6103
+test_loss=4.3163, test_miou=0.7477, test_oa=0.9080, test_macc=0.8304
+-------------------------------------------------------

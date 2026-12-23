@@ -1,0 +1,1940 @@
+random seed 4464
+Param groups = {
+  "decay": {
+    "weight_decay": 0.0001,
+    "params": [
+      "in_linear.weight",
+      "stage1.sa.mlp.0.weight",
+      "stage1.InvResMLPs.0.lba1.0.weight",
+      "stage1.InvResMLPs.0.lba2.0.weight",
+      "stage1.InvResMLPs.0.lba2.3.weight",
+      "stage1.InvResMLPs.1.lba1.0.weight",
+      "stage1.InvResMLPs.1.lba2.0.weight",
+      "stage1.InvResMLPs.1.lba2.3.weight",
+      "stage1.InvResMLPs.2.lba1.0.weight",
+      "stage1.InvResMLPs.2.lba2.0.weight",
+      "stage1.InvResMLPs.2.lba2.3.weight",
+      "stage2.sa.mlp.0.weight",
+      "stage2.InvResMLPs.0.lba1.0.weight",
+      "stage2.InvResMLPs.0.lba2.0.weight",
+      "stage2.InvResMLPs.0.lba2.3.weight",
+      "stage2.InvResMLPs.1.lba1.0.weight",
+      "stage2.InvResMLPs.1.lba2.0.weight",
+      "stage2.InvResMLPs.1.lba2.3.weight",
+      "stage2.InvResMLPs.2.lba1.0.weight",
+      "stage2.InvResMLPs.2.lba2.0.weight",
+      "stage2.InvResMLPs.2.lba2.3.weight",
+      "stage2.InvResMLPs.3.lba1.0.weight",
+      "stage2.InvResMLPs.3.lba2.0.weight",
+      "stage2.InvResMLPs.3.lba2.3.weight",
+      "stage2.InvResMLPs.4.lba1.0.weight",
+      "stage2.InvResMLPs.4.lba2.0.weight",
+      "stage2.InvResMLPs.4.lba2.3.weight",
+      "stage2.InvResMLPs.5.lba1.0.weight",
+      "stage2.InvResMLPs.5.lba2.0.weight",
+      "stage2.InvResMLPs.5.lba2.3.weight",
+      "stage3.sa.mlp.0.weight",
+      "stage3.InvResMLPs.0.lba1.0.weight",
+      "stage3.InvResMLPs.0.lba2.0.weight",
+      "stage3.InvResMLPs.0.lba2.3.weight",
+      "stage3.InvResMLPs.1.lba1.0.weight",
+      "stage3.InvResMLPs.1.lba2.0.weight",
+      "stage3.InvResMLPs.1.lba2.3.weight",
+      "stage3.InvResMLPs.2.lba1.0.weight",
+      "stage3.InvResMLPs.2.lba2.0.weight",
+      "stage3.InvResMLPs.2.lba2.3.weight",
+      "stage4.sa.mlp.0.weight",
+      "stage4.InvResMLPs.0.lba1.0.weight",
+      "stage4.InvResMLPs.0.lba2.0.weight",
+      "stage4.InvResMLPs.0.lba2.3.weight",
+      "stage4.InvResMLPs.1.lba1.0.weight",
+      "stage4.InvResMLPs.1.lba2.0.weight",
+      "stage4.InvResMLPs.1.lba2.3.weight",
+      "stage4.InvResMLPs.2.lba1.0.weight",
+      "stage4.InvResMLPs.2.lba2.0.weight",
+      "stage4.InvResMLPs.2.lba2.3.weight",
+      "fp1.mlp.0.weight",
+      "fp1.mlp.3.weight",
+      "coarse_mlp1.0.weight",
+      "coarse_mlp1.3.weight",
+      "memory1.attention.q_proj.weight",
+      "memory1.attention.k_proj.weight",
+      "memory1.attention.v_proj.weight",
+      "memory1.attn_mlp.0.weight",
+      "memory1.attn_mlp.4.weight",
+      "fp2.mlp.0.weight",
+      "fp2.mlp.3.weight",
+      "coarse_mlp2.0.weight",
+      "coarse_mlp2.3.weight",
+      "memory2.attention.q_proj.weight",
+      "memory2.attention.k_proj.weight",
+      "memory2.attention.v_proj.weight",
+      "memory2.attn_mlp.0.weight",
+      "memory2.attn_mlp.4.weight",
+      "fp3.mlp.0.weight",
+      "fp3.mlp.3.weight",
+      "fp4.mlp.0.weight",
+      "fp4.mlp.3.weight",
+      "out_mlp.0.weight",
+      "out_mlp.4.weight"
+    ]
+  },
+  "no_decay": {
+    "weight_decay": 0,
+    "params": [
+      "in_linear.bias",
+      "stage1.sa.mlp.1.weight",
+      "stage1.sa.mlp.1.bias",
+      "stage1.InvResMLPs.0.lba1.1.weight",
+      "stage1.InvResMLPs.0.lba1.1.bias",
+      "stage1.InvResMLPs.0.lba2.1.weight",
+      "stage1.InvResMLPs.0.lba2.1.bias",
+      "stage1.InvResMLPs.0.lba2.4.weight",
+      "stage1.InvResMLPs.0.lba2.4.bias",
+      "stage1.InvResMLPs.1.lba1.1.weight",
+      "stage1.InvResMLPs.1.lba1.1.bias",
+      "stage1.InvResMLPs.1.lba2.1.weight",
+      "stage1.InvResMLPs.1.lba2.1.bias",
+      "stage1.InvResMLPs.1.lba2.4.weight",
+      "stage1.InvResMLPs.1.lba2.4.bias",
+      "stage1.InvResMLPs.2.lba1.1.weight",
+      "stage1.InvResMLPs.2.lba1.1.bias",
+      "stage1.InvResMLPs.2.lba2.1.weight",
+      "stage1.InvResMLPs.2.lba2.1.bias",
+      "stage1.InvResMLPs.2.lba2.4.weight",
+      "stage1.InvResMLPs.2.lba2.4.bias",
+      "stage2.sa.mlp.1.weight",
+      "stage2.sa.mlp.1.bias",
+      "stage2.InvResMLPs.0.lba1.1.weight",
+      "stage2.InvResMLPs.0.lba1.1.bias",
+      "stage2.InvResMLPs.0.lba2.1.weight",
+      "stage2.InvResMLPs.0.lba2.1.bias",
+      "stage2.InvResMLPs.0.lba2.4.weight",
+      "stage2.InvResMLPs.0.lba2.4.bias",
+      "stage2.InvResMLPs.1.lba1.1.weight",
+      "stage2.InvResMLPs.1.lba1.1.bias",
+      "stage2.InvResMLPs.1.lba2.1.weight",
+      "stage2.InvResMLPs.1.lba2.1.bias",
+      "stage2.InvResMLPs.1.lba2.4.weight",
+      "stage2.InvResMLPs.1.lba2.4.bias",
+      "stage2.InvResMLPs.2.lba1.1.weight",
+      "stage2.InvResMLPs.2.lba1.1.bias",
+      "stage2.InvResMLPs.2.lba2.1.weight",
+      "stage2.InvResMLPs.2.lba2.1.bias",
+      "stage2.InvResMLPs.2.lba2.4.weight",
+      "stage2.InvResMLPs.2.lba2.4.bias",
+      "stage2.InvResMLPs.3.lba1.1.weight",
+      "stage2.InvResMLPs.3.lba1.1.bias",
+      "stage2.InvResMLPs.3.lba2.1.weight",
+      "stage2.InvResMLPs.3.lba2.1.bias",
+      "stage2.InvResMLPs.3.lba2.4.weight",
+      "stage2.InvResMLPs.3.lba2.4.bias",
+      "stage2.InvResMLPs.4.lba1.1.weight",
+      "stage2.InvResMLPs.4.lba1.1.bias",
+      "stage2.InvResMLPs.4.lba2.1.weight",
+      "stage2.InvResMLPs.4.lba2.1.bias",
+      "stage2.InvResMLPs.4.lba2.4.weight",
+      "stage2.InvResMLPs.4.lba2.4.bias",
+      "stage2.InvResMLPs.5.lba1.1.weight",
+      "stage2.InvResMLPs.5.lba1.1.bias",
+      "stage2.InvResMLPs.5.lba2.1.weight",
+      "stage2.InvResMLPs.5.lba2.1.bias",
+      "stage2.InvResMLPs.5.lba2.4.weight",
+      "stage2.InvResMLPs.5.lba2.4.bias",
+      "stage3.sa.mlp.1.weight",
+      "stage3.sa.mlp.1.bias",
+      "stage3.InvResMLPs.0.lba1.1.weight",
+      "stage3.InvResMLPs.0.lba1.1.bias",
+      "stage3.InvResMLPs.0.lba2.1.weight",
+      "stage3.InvResMLPs.0.lba2.1.bias",
+      "stage3.InvResMLPs.0.lba2.4.weight",
+      "stage3.InvResMLPs.0.lba2.4.bias",
+      "stage3.InvResMLPs.1.lba1.1.weight",
+      "stage3.InvResMLPs.1.lba1.1.bias",
+      "stage3.InvResMLPs.1.lba2.1.weight",
+      "stage3.InvResMLPs.1.lba2.1.bias",
+      "stage3.InvResMLPs.1.lba2.4.weight",
+      "stage3.InvResMLPs.1.lba2.4.bias",
+      "stage3.InvResMLPs.2.lba1.1.weight",
+      "stage3.InvResMLPs.2.lba1.1.bias",
+      "stage3.InvResMLPs.2.lba2.1.weight",
+      "stage3.InvResMLPs.2.lba2.1.bias",
+      "stage3.InvResMLPs.2.lba2.4.weight",
+      "stage3.InvResMLPs.2.lba2.4.bias",
+      "stage4.sa.mlp.1.weight",
+      "stage4.sa.mlp.1.bias",
+      "stage4.InvResMLPs.0.lba1.1.weight",
+      "stage4.InvResMLPs.0.lba1.1.bias",
+      "stage4.InvResMLPs.0.lba2.1.weight",
+      "stage4.InvResMLPs.0.lba2.1.bias",
+      "stage4.InvResMLPs.0.lba2.4.weight",
+      "stage4.InvResMLPs.0.lba2.4.bias",
+      "stage4.InvResMLPs.1.lba1.1.weight",
+      "stage4.InvResMLPs.1.lba1.1.bias",
+      "stage4.InvResMLPs.1.lba2.1.weight",
+      "stage4.InvResMLPs.1.lba2.1.bias",
+      "stage4.InvResMLPs.1.lba2.4.weight",
+      "stage4.InvResMLPs.1.lba2.4.bias",
+      "stage4.InvResMLPs.2.lba1.1.weight",
+      "stage4.InvResMLPs.2.lba1.1.bias",
+      "stage4.InvResMLPs.2.lba2.1.weight",
+      "stage4.InvResMLPs.2.lba2.1.bias",
+      "stage4.InvResMLPs.2.lba2.4.weight",
+      "stage4.InvResMLPs.2.lba2.4.bias",
+      "fp1.mlp.1.weight",
+      "fp1.mlp.1.bias",
+      "fp1.mlp.4.weight",
+      "fp1.mlp.4.bias",
+      "coarse_mlp1.1.weight",
+      "coarse_mlp1.1.bias",
+      "coarse_mlp1.3.bias",
+      "memory1.attention.q_proj.bias",
+      "memory1.attention.k_proj.bias",
+      "memory1.attention.v_proj.bias",
+      "memory1.attn_mlp.0.bias",
+      "memory1.attn_mlp.1.weight",
+      "memory1.attn_mlp.1.bias",
+      "memory1.attn_mlp.4.bias",
+      "fp2.mlp.1.weight",
+      "fp2.mlp.1.bias",
+      "fp2.mlp.4.weight",
+      "fp2.mlp.4.bias",
+      "coarse_mlp2.1.weight",
+      "coarse_mlp2.1.bias",
+      "coarse_mlp2.3.bias",
+      "memory2.attention.q_proj.bias",
+      "memory2.attention.k_proj.bias",
+      "memory2.attention.v_proj.bias",
+      "memory2.attn_mlp.0.bias",
+      "memory2.attn_mlp.1.weight",
+      "memory2.attn_mlp.1.bias",
+      "memory2.attn_mlp.4.bias",
+      "fp3.mlp.1.weight",
+      "fp3.mlp.1.bias",
+      "fp3.mlp.4.weight",
+      "fp3.mlp.4.bias",
+      "fp4.mlp.1.weight",
+      "fp4.mlp.1.bias",
+      "fp4.mlp.4.weight",
+      "fp4.mlp.4.bias",
+      "out_mlp.1.weight",
+      "out_mlp.1.bias",
+      "out_mlp.4.bias"
+    ]
+  }
+}
+Epoch 0
+
+ceiling:   0.8629
+floor:   0.9622
+wall:   0.6649
+beam:   0.0000
+column:   0.0000
+window:   0.3877
+door:   0.0976
+table:   0.6732
+chair:   0.7342
+sofa:   0.0000
+bookcase:   0.5738
+board:   0.2608
+clutter:   0.3787
+val_loss=1.3616, val_miou=0.4305, val_oa=0.7833, val_macc=0.5396
+-------------------------------------------------------
+Epoch 1
+
+ceiling:   0.8787
+floor:   0.9664
+wall:   0.7120
+beam:   0.0000
+column:   0.0000
+window:   0.4742
+door:   0.2511
+table:   0.6957
+chair:   0.6619
+sofa:   0.0000
+bookcase:   0.4605
+board:   0.6060
+clutter:   0.4297
+val_loss=1.3202, val_miou=0.4720, val_oa=0.8058, val_macc=0.5507
+-------------------------------------------------------
+Epoch 2
+
+ceiling:   0.9019
+floor:   0.9713
+wall:   0.7542
+beam:   0.0000
+column:   0.0715
+window:   0.5435
+door:   0.4161
+table:   0.7661
+chair:   0.7807
+sofa:   0.4980
+bookcase:   0.6685
+board:   0.5891
+clutter:   0.5229
+val_loss=1.2167, val_miou=0.5757, val_oa=0.8489, val_macc=0.6582
+-------------------------------------------------------
+Epoch 3
+
+ceiling:   0.9033
+floor:   0.9680
+wall:   0.7411
+beam:   0.0000
+column:   0.0378
+window:   0.2940
+door:   0.3649
+table:   0.7695
+chair:   0.8335
+sofa:   0.4784
+bookcase:   0.6815
+board:   0.5501
+clutter:   0.5069
+val_loss=1.2500, val_miou=0.5484, val_oa=0.8422, val_macc=0.6215
+-------------------------------------------------------
+Epoch 4
+
+ceiling:   0.9030
+floor:   0.9757
+wall:   0.7666
+beam:   0.0000
+column:   0.2078
+window:   0.4555
+door:   0.4748
+table:   0.7426
+chair:   0.8334
+sofa:   0.3488
+bookcase:   0.7316
+board:   0.5949
+clutter:   0.5149
+val_loss=1.2066, val_miou=0.5807, val_oa=0.8578, val_macc=0.6613
+-------------------------------------------------------
+Epoch 5
+
+ceiling:   0.9078
+floor:   0.9752
+wall:   0.7771
+beam:   0.0000
+column:   0.1433
+window:   0.4481
+door:   0.5471
+table:   0.7365
+chair:   0.8626
+sofa:   0.3523
+bookcase:   0.7072
+board:   0.6123
+clutter:   0.5160
+val_loss=1.2032, val_miou=0.5835, val_oa=0.8602, val_macc=0.6611
+-------------------------------------------------------
+Epoch 6
+
+ceiling:   0.8993
+floor:   0.9757
+wall:   0.7920
+beam:   0.0000
+column:   0.1856
+window:   0.5532
+door:   0.5738
+table:   0.7881
+chair:   0.8781
+sofa:   0.5607
+bookcase:   0.7252
+board:   0.6383
+clutter:   0.5308
+val_loss=1.1771, val_miou=0.6231, val_oa=0.8717, val_macc=0.7056
+-------------------------------------------------------
+Epoch 7
+
+ceiling:   0.8911
+floor:   0.9722
+wall:   0.7760
+beam:   0.0000
+column:   0.1826
+window:   0.5534
+door:   0.5041
+table:   0.8012
+chair:   0.8495
+sofa:   0.5126
+bookcase:   0.7286
+board:   0.6399
+clutter:   0.5244
+val_loss=1.1931, val_miou=0.6104, val_oa=0.8657, val_macc=0.7026
+-------------------------------------------------------
+Epoch 8
+
+ceiling:   0.8905
+floor:   0.9754
+wall:   0.7371
+beam:   0.0000
+column:   0.0993
+window:   0.2063
+door:   0.6002
+table:   0.7952
+chair:   0.8874
+sofa:   0.7785
+bookcase:   0.6767
+board:   0.6720
+clutter:   0.4890
+val_loss=1.2465, val_miou=0.6006, val_oa=0.8452, val_macc=0.6755
+-------------------------------------------------------
+Epoch 9
+
+ceiling:   0.9264
+floor:   0.9748
+wall:   0.7920
+beam:   0.0000
+column:   0.1841
+window:   0.5288
+door:   0.5761
+table:   0.7884
+chair:   0.8752
+sofa:   0.5921
+bookcase:   0.7466
+board:   0.6459
+clutter:   0.5705
+val_loss=1.1900, val_miou=0.6308, val_oa=0.8774, val_macc=0.6992
+-------------------------------------------------------
+Epoch 10
+
+ceiling:   0.9245
+floor:   0.9762
+wall:   0.7998
+beam:   0.0000
+column:   0.2750
+window:   0.5793
+door:   0.5659
+table:   0.7943
+chair:   0.8712
+sofa:   0.3849
+bookcase:   0.7492
+board:   0.6957
+clutter:   0.5661
+val_loss=1.1734, val_miou=0.6294, val_oa=0.8807, val_macc=0.6949
+-------------------------------------------------------
+Epoch 11
+
+ceiling:   0.9136
+floor:   0.9775
+wall:   0.7788
+beam:   0.0000
+column:   0.2863
+window:   0.4893
+door:   0.5423
+table:   0.7884
+chair:   0.8926
+sofa:   0.6715
+bookcase:   0.7422
+board:   0.6197
+clutter:   0.5631
+val_loss=1.1866, val_miou=0.6358, val_oa=0.8720, val_macc=0.7109
+-------------------------------------------------------
+Epoch 12
+
+ceiling:   0.9213
+floor:   0.9759
+wall:   0.7965
+beam:   0.0000
+column:   0.3126
+window:   0.5121
+door:   0.6672
+table:   0.7814
+chair:   0.8946
+sofa:   0.7211
+bookcase:   0.7622
+board:   0.6919
+clutter:   0.5694
+val_loss=1.1676, val_miou=0.6620, val_oa=0.8822, val_macc=0.7422
+-------------------------------------------------------
+Epoch 13
+
+ceiling:   0.9082
+floor:   0.9769
+wall:   0.7715
+beam:   0.0000
+column:   0.2061
+window:   0.4971
+door:   0.5632
+table:   0.8025
+chair:   0.8897
+sofa:   0.6195
+bookcase:   0.7280
+board:   0.6714
+clutter:   0.5656
+val_loss=1.2077, val_miou=0.6307, val_oa=0.8654, val_macc=0.7053
+-------------------------------------------------------
+Epoch 14
+
+ceiling:   0.9329
+floor:   0.9771
+wall:   0.8127
+beam:   0.0000
+column:   0.2541
+window:   0.5385
+door:   0.6912
+table:   0.8046
+chair:   0.8919
+sofa:   0.7293
+bookcase:   0.7248
+board:   0.7355
+clutter:   0.5755
+val_loss=1.1763, val_miou=0.6668, val_oa=0.8849, val_macc=0.7335
+-------------------------------------------------------
+Epoch 15
+
+ceiling:   0.9248
+floor:   0.9773
+wall:   0.8147
+beam:   0.0000
+column:   0.2592
+window:   0.5741
+door:   0.6475
+table:   0.8015
+chair:   0.8906
+sofa:   0.6792
+bookcase:   0.7151
+board:   0.6257
+clutter:   0.5536
+val_loss=1.1765, val_miou=0.6510, val_oa=0.8816, val_macc=0.7315
+-------------------------------------------------------
+Epoch 16
+
+ceiling:   0.9310
+floor:   0.9782
+wall:   0.8223
+beam:   0.0000
+column:   0.3410
+window:   0.5989
+door:   0.7113
+table:   0.7984
+chair:   0.9022
+sofa:   0.7129
+bookcase:   0.7367
+board:   0.7616
+clutter:   0.6068
+val_loss=1.1531, val_miou=0.6847, val_oa=0.8936, val_macc=0.7558
+-------------------------------------------------------
+Epoch 17
+
+ceiling:   0.9203
+floor:   0.9779
+wall:   0.7887
+beam:   0.0000
+column:   0.1688
+window:   0.5584
+door:   0.6615
+table:   0.7600
+chair:   0.8876
+sofa:   0.6903
+bookcase:   0.7498
+board:   0.7461
+clutter:   0.5830
+val_loss=1.1837, val_miou=0.6533, val_oa=0.8811, val_macc=0.7187
+-------------------------------------------------------
+Epoch 18
+
+ceiling:   0.9363
+floor:   0.9777
+wall:   0.8063
+beam:   0.0000
+column:   0.1388
+window:   0.5914
+door:   0.6514
+table:   0.7847
+chair:   0.8918
+sofa:   0.7580
+bookcase:   0.7566
+board:   0.6866
+clutter:   0.5966
+val_loss=1.1819, val_miou=0.6597, val_oa=0.8872, val_macc=0.7362
+-------------------------------------------------------
+Epoch 19
+
+ceiling:   0.9336
+floor:   0.9789
+wall:   0.7974
+beam:   0.0000
+column:   0.2435
+window:   0.5370
+door:   0.6655
+table:   0.8096
+chair:   0.8889
+sofa:   0.7379
+bookcase:   0.7505
+board:   0.7407
+clutter:   0.5947
+val_loss=1.1758, val_miou=0.6675, val_oa=0.8863, val_macc=0.7342
+-------------------------------------------------------
+Epoch 20
+
+ceiling:   0.9355
+floor:   0.9785
+wall:   0.8221
+beam:   0.0000
+column:   0.2812
+window:   0.5793
+door:   0.6856
+table:   0.8035
+chair:   0.9049
+sofa:   0.7187
+bookcase:   0.7432
+board:   0.7777
+clutter:   0.5948
+val_loss=1.1632, val_miou=0.6788, val_oa=0.8931, val_macc=0.7550
+-------------------------------------------------------
+Epoch 21
+
+ceiling:   0.9351
+floor:   0.9782
+wall:   0.8082
+beam:   0.0000
+column:   0.3219
+window:   0.5023
+door:   0.7043
+table:   0.7790
+chair:   0.8966
+sofa:   0.7708
+bookcase:   0.7679
+board:   0.7228
+clutter:   0.6089
+val_loss=1.1677, val_miou=0.6766, val_oa=0.8888, val_macc=0.7483
+-------------------------------------------------------
+Epoch 22
+
+ceiling:   0.9234
+floor:   0.9786
+wall:   0.7993
+beam:   0.0000
+column:   0.2942
+window:   0.5602
+door:   0.7074
+table:   0.7912
+chair:   0.9034
+sofa:   0.7616
+bookcase:   0.7570
+board:   0.8126
+clutter:   0.5929
+val_loss=1.1687, val_miou=0.6832, val_oa=0.8883, val_macc=0.7504
+-------------------------------------------------------
+Epoch 23
+
+ceiling:   0.9274
+floor:   0.9786
+wall:   0.8269
+beam:   0.0000
+column:   0.2379
+window:   0.5716
+door:   0.7247
+table:   0.7746
+chair:   0.8976
+sofa:   0.7063
+bookcase:   0.7473
+board:   0.7594
+clutter:   0.5902
+val_loss=1.1704, val_miou=0.6725, val_oa=0.8906, val_macc=0.7399
+-------------------------------------------------------
+Epoch 24
+
+ceiling:   0.9146
+floor:   0.9791
+wall:   0.8191
+beam:   0.0000
+column:   0.1710
+window:   0.5665
+door:   0.7499
+table:   0.7923
+chair:   0.9125
+sofa:   0.7953
+bookcase:   0.7690
+board:   0.7858
+clutter:   0.5658
+val_loss=1.1740, val_miou=0.6785, val_oa=0.8882, val_macc=0.7391
+-------------------------------------------------------
+Epoch 25
+
+ceiling:   0.9178
+floor:   0.9791
+wall:   0.7973
+beam:   0.0000
+column:   0.2547
+window:   0.4906
+door:   0.6948
+table:   0.7941
+chair:   0.9039
+sofa:   0.7802
+bookcase:   0.7013
+board:   0.6244
+clutter:   0.5616
+val_loss=1.2036, val_miou=0.6538, val_oa=0.8755, val_macc=0.7184
+-------------------------------------------------------
+Epoch 26
+
+ceiling:   0.9095
+floor:   0.9787
+wall:   0.8067
+beam:   0.0000
+column:   0.2004
+window:   0.5551
+door:   0.7135
+table:   0.8083
+chair:   0.8958
+sofa:   0.7581
+bookcase:   0.7049
+board:   0.5800
+clutter:   0.5739
+val_loss=1.1879, val_miou=0.6527, val_oa=0.8797, val_macc=0.7279
+-------------------------------------------------------
+Epoch 27
+
+ceiling:   0.9267
+floor:   0.9782
+wall:   0.8345
+beam:   0.0000
+column:   0.3007
+window:   0.5532
+door:   0.6671
+table:   0.7865
+chair:   0.8976
+sofa:   0.5637
+bookcase:   0.7410
+board:   0.7491
+clutter:   0.5788
+val_loss=1.1637, val_miou=0.6598, val_oa=0.8903, val_macc=0.7263
+-------------------------------------------------------
+Epoch 28
+
+ceiling:   0.9394
+floor:   0.9790
+wall:   0.8191
+beam:   0.0000
+column:   0.2156
+window:   0.5862
+door:   0.7081
+table:   0.8056
+chair:   0.8970
+sofa:   0.7051
+bookcase:   0.7697
+board:   0.7488
+clutter:   0.6025
+val_loss=1.1611, val_miou=0.6751, val_oa=0.8955, val_macc=0.7368
+-------------------------------------------------------
+Epoch 29
+
+ceiling:   0.9256
+floor:   0.9785
+wall:   0.8214
+beam:   0.0000
+column:   0.2730
+window:   0.5794
+door:   0.7302
+table:   0.8033
+chair:   0.8961
+sofa:   0.7165
+bookcase:   0.7527
+board:   0.8069
+clutter:   0.5770
+val_loss=1.1672, val_miou=0.6816, val_oa=0.8913, val_macc=0.7459
+-------------------------------------------------------
+Epoch 30
+
+ceiling:   0.9312
+floor:   0.9781
+wall:   0.8209
+beam:   0.0000
+column:   0.2656
+window:   0.5679
+door:   0.7097
+table:   0.7981
+chair:   0.8980
+sofa:   0.6970
+bookcase:   0.7353
+board:   0.7530
+clutter:   0.5856
+val_loss=1.1816, val_miou=0.6723, val_oa=0.8889, val_macc=0.7361
+-------------------------------------------------------
+Epoch 31
+
+ceiling:   0.9294
+floor:   0.9789
+wall:   0.8172
+beam:   0.0000
+column:   0.2199
+window:   0.5438
+door:   0.6944
+table:   0.7942
+chair:   0.9006
+sofa:   0.6992
+bookcase:   0.7126
+board:   0.7573
+clutter:   0.5741
+val_loss=1.1847, val_miou=0.6632, val_oa=0.8851, val_macc=0.7266
+-------------------------------------------------------
+Epoch 32
+
+ceiling:   0.9184
+floor:   0.9789
+wall:   0.8178
+beam:   0.0000
+column:   0.2466
+window:   0.5269
+door:   0.6421
+table:   0.8013
+chair:   0.9058
+sofa:   0.7071
+bookcase:   0.7420
+board:   0.7359
+clutter:   0.5287
+val_loss=1.1843, val_miou=0.6578, val_oa=0.8825, val_macc=0.7267
+-------------------------------------------------------
+Epoch 33
+
+ceiling:   0.9279
+floor:   0.9796
+wall:   0.8270
+beam:   0.0000
+column:   0.2409
+window:   0.5592
+door:   0.7469
+table:   0.7917
+chair:   0.9073
+sofa:   0.7072
+bookcase:   0.7553
+board:   0.7525
+clutter:   0.5684
+val_loss=1.1673, val_miou=0.6741, val_oa=0.8907, val_macc=0.7386
+-------------------------------------------------------
+Epoch 34
+
+ceiling:   0.9260
+floor:   0.9791
+wall:   0.8217
+beam:   0.0000
+column:   0.2589
+window:   0.5473
+door:   0.6948
+table:   0.8127
+chair:   0.8977
+sofa:   0.6780
+bookcase:   0.7515
+board:   0.6989
+clutter:   0.5913
+val_loss=1.1628, val_miou=0.6660, val_oa=0.8911, val_macc=0.7327
+-------------------------------------------------------
+Epoch 35
+
+ceiling:   0.9401
+floor:   0.9791
+wall:   0.8217
+beam:   0.0000
+column:   0.2672
+window:   0.5670
+door:   0.6882
+table:   0.7984
+chair:   0.9019
+sofa:   0.7527
+bookcase:   0.7561
+board:   0.7445
+clutter:   0.6005
+val_loss=1.1674, val_miou=0.6783, val_oa=0.8928, val_macc=0.7442
+-------------------------------------------------------
+Epoch 36
+
+ceiling:   0.9126
+floor:   0.9793
+wall:   0.8233
+beam:   0.0000
+column:   0.2959
+window:   0.5108
+door:   0.7187
+table:   0.8100
+chair:   0.9055
+sofa:   0.7103
+bookcase:   0.7741
+board:   0.6907
+clutter:   0.6160
+val_loss=1.1746, val_miou=0.6729, val_oa=0.8894, val_macc=0.7455
+-------------------------------------------------------
+Epoch 37
+
+ceiling:   0.9332
+floor:   0.9790
+wall:   0.8085
+beam:   0.0000
+column:   0.1273
+window:   0.5140
+door:   0.6419
+table:   0.8071
+chair:   0.9132
+sofa:   0.7685
+bookcase:   0.7604
+board:   0.7253
+clutter:   0.6041
+val_loss=1.1827, val_miou=0.6602, val_oa=0.8886, val_macc=0.7266
+-------------------------------------------------------
+Epoch 38
+
+ceiling:   0.9261
+floor:   0.9796
+wall:   0.8057
+beam:   0.0000
+column:   0.2515
+window:   0.5328
+door:   0.7267
+table:   0.7901
+chair:   0.9101
+sofa:   0.7040
+bookcase:   0.7535
+board:   0.7682
+clutter:   0.5902
+val_loss=1.1908, val_miou=0.6722, val_oa=0.8841, val_macc=0.7395
+-------------------------------------------------------
+Epoch 39
+
+ceiling:   0.9243
+floor:   0.9775
+wall:   0.8039
+beam:   0.0000
+column:   0.0872
+window:   0.5617
+door:   0.7022
+table:   0.8006
+chair:   0.9119
+sofa:   0.7174
+bookcase:   0.7531
+board:   0.7332
+clutter:   0.5996
+val_loss=1.1851, val_miou=0.6594, val_oa=0.8877, val_macc=0.7209
+-------------------------------------------------------
+Epoch 40
+
+ceiling:   0.9395
+floor:   0.9789
+wall:   0.8230
+beam:   0.0000
+column:   0.2330
+window:   0.5590
+door:   0.7068
+table:   0.7979
+chair:   0.9002
+sofa:   0.7225
+bookcase:   0.7447
+board:   0.7150
+clutter:   0.6094
+val_loss=1.1754, val_miou=0.6715, val_oa=0.8927, val_macc=0.7431
+-------------------------------------------------------
+Epoch 41
+
+ceiling:   0.9415
+floor:   0.9795
+wall:   0.8286
+beam:   0.0000
+column:   0.2039
+window:   0.5396
+door:   0.6777
+table:   0.8086
+chair:   0.9070
+sofa:   0.7760
+bookcase:   0.7500
+board:   0.7588
+clutter:   0.6040
+val_loss=1.1727, val_miou=0.6750, val_oa=0.8937, val_macc=0.7445
+-------------------------------------------------------
+Epoch 42
+
+ceiling:   0.9367
+floor:   0.9789
+wall:   0.8296
+beam:   0.0000
+column:   0.2694
+window:   0.5532
+door:   0.7392
+table:   0.8077
+chair:   0.9035
+sofa:   0.7003
+bookcase:   0.7553
+board:   0.7710
+clutter:   0.6009
+val_loss=1.1724, val_miou=0.6804, val_oa=0.8952, val_macc=0.7485
+-------------------------------------------------------
+Epoch 43
+
+ceiling:   0.9401
+floor:   0.9790
+wall:   0.8320
+beam:   0.0000
+column:   0.2654
+window:   0.5264
+door:   0.7241
+table:   0.8076
+chair:   0.9083
+sofa:   0.7840
+bookcase:   0.7486
+board:   0.7663
+clutter:   0.6104
+val_loss=1.1648, val_miou=0.6840, val_oa=0.8963, val_macc=0.7468
+-------------------------------------------------------
+Epoch 44
+
+ceiling:   0.9294
+floor:   0.9793
+wall:   0.8255
+beam:   0.0000
+column:   0.2443
+window:   0.5595
+door:   0.7641
+table:   0.8122
+chair:   0.9003
+sofa:   0.7400
+bookcase:   0.7578
+board:   0.8186
+clutter:   0.5719
+val_loss=1.1695, val_miou=0.6848, val_oa=0.8939, val_macc=0.7450
+-------------------------------------------------------
+Epoch 45
+
+ceiling:   0.9302
+floor:   0.9798
+wall:   0.8130
+beam:   0.0000
+column:   0.2526
+window:   0.4646
+door:   0.7058
+table:   0.8094
+chair:   0.9044
+sofa:   0.7593
+bookcase:   0.7479
+board:   0.6957
+clutter:   0.5694
+val_loss=1.1945, val_miou=0.6640, val_oa=0.8872, val_macc=0.7335
+-------------------------------------------------------
+Epoch 46
+
+ceiling:   0.9371
+floor:   0.9792
+wall:   0.8227
+beam:   0.0000
+column:   0.2392
+window:   0.5610
+door:   0.7249
+table:   0.7949
+chair:   0.9076
+sofa:   0.7920
+bookcase:   0.7552
+board:   0.7609
+clutter:   0.5921
+val_loss=1.1814, val_miou=0.6821, val_oa=0.8925, val_macc=0.7502
+-------------------------------------------------------
+Epoch 47
+
+ceiling:   0.9427
+floor:   0.9793
+wall:   0.8303
+beam:   0.0000
+column:   0.2163
+window:   0.5744
+door:   0.7252
+table:   0.8052
+chair:   0.9067
+sofa:   0.7768
+bookcase:   0.7510
+board:   0.7276
+clutter:   0.5973
+val_loss=1.1685, val_miou=0.6794, val_oa=0.8947, val_macc=0.7518
+-------------------------------------------------------
+Epoch 48
+
+ceiling:   0.9296
+floor:   0.9786
+wall:   0.8088
+beam:   0.0000
+column:   0.2395
+window:   0.4404
+door:   0.7529
+table:   0.7998
+chair:   0.9032
+sofa:   0.7789
+bookcase:   0.7464
+board:   0.6829
+clutter:   0.6045
+val_loss=1.1838, val_miou=0.6666, val_oa=0.8878, val_macc=0.7331
+-------------------------------------------------------
+Epoch 49
+
+ceiling:   0.9358
+floor:   0.9789
+wall:   0.8341
+beam:   0.0000
+column:   0.2736
+window:   0.5713
+door:   0.6767
+table:   0.7960
+chair:   0.9010
+sofa:   0.7271
+bookcase:   0.7505
+board:   0.7539
+clutter:   0.5880
+val_loss=1.1776, val_miou=0.6759, val_oa=0.8936, val_macc=0.7476
+-------------------------------------------------------
+Epoch 50
+
+ceiling:   0.9438
+floor:   0.9785
+wall:   0.8202
+beam:   0.0000
+column:   0.1518
+window:   0.5051
+door:   0.7295
+table:   0.8042
+chair:   0.9088
+sofa:   0.7625
+bookcase:   0.7498
+board:   0.7609
+clutter:   0.5938
+val_loss=1.1851, val_miou=0.6699, val_oa=0.8904, val_macc=0.7329
+-------------------------------------------------------
+Epoch 51
+
+ceiling:   0.9354
+floor:   0.9797
+wall:   0.8132
+beam:   0.0000
+column:   0.2979
+window:   0.5111
+door:   0.6930
+table:   0.7931
+chair:   0.9161
+sofa:   0.7719
+bookcase:   0.7383
+board:   0.7019
+clutter:   0.5774
+val_loss=1.1884, val_miou=0.6715, val_oa=0.8879, val_macc=0.7388
+-------------------------------------------------------
+Epoch 52
+
+ceiling:   0.9445
+floor:   0.9796
+wall:   0.8121
+beam:   0.0000
+column:   0.2795
+window:   0.5305
+door:   0.7361
+table:   0.8103
+chair:   0.9054
+sofa:   0.7331
+bookcase:   0.7615
+board:   0.7365
+clutter:   0.6040
+val_loss=1.1817, val_miou=0.6795, val_oa=0.8930, val_macc=0.7526
+-------------------------------------------------------
+Epoch 53
+
+ceiling:   0.9362
+floor:   0.9786
+wall:   0.8259
+beam:   0.0000
+column:   0.2394
+window:   0.5675
+door:   0.7498
+table:   0.8040
+chair:   0.9069
+sofa:   0.7746
+bookcase:   0.7684
+board:   0.7825
+clutter:   0.6136
+val_loss=1.1738, val_miou=0.6883, val_oa=0.8954, val_macc=0.7504
+-------------------------------------------------------
+Epoch 54
+
+ceiling:   0.9344
+floor:   0.9793
+wall:   0.8261
+beam:   0.0000
+column:   0.2436
+window:   0.5197
+door:   0.7082
+table:   0.8050
+chair:   0.9070
+sofa:   0.7210
+bookcase:   0.7598
+board:   0.7126
+clutter:   0.5989
+val_loss=1.1864, val_miou=0.6704, val_oa=0.8913, val_macc=0.7370
+-------------------------------------------------------
+Epoch 55
+
+ceiling:   0.9354
+floor:   0.9794
+wall:   0.8186
+beam:   0.0000
+column:   0.2556
+window:   0.5659
+door:   0.6217
+table:   0.8101
+chair:   0.9052
+sofa:   0.7389
+bookcase:   0.7684
+board:   0.7274
+clutter:   0.6078
+val_loss=1.1820, val_miou=0.6719, val_oa=0.8915, val_macc=0.7421
+-------------------------------------------------------
+Epoch 56
+
+ceiling:   0.9386
+floor:   0.9795
+wall:   0.8238
+beam:   0.0000
+column:   0.2150
+window:   0.5158
+door:   0.7428
+table:   0.8070
+chair:   0.9138
+sofa:   0.7547
+bookcase:   0.7466
+board:   0.7315
+clutter:   0.5907
+val_loss=1.1861, val_miou=0.6738, val_oa=0.8916, val_macc=0.7376
+-------------------------------------------------------
+Epoch 57
+
+ceiling:   0.9386
+floor:   0.9797
+wall:   0.8102
+beam:   0.0000
+column:   0.1975
+window:   0.5114
+door:   0.6973
+table:   0.8064
+chair:   0.9123
+sofa:   0.7569
+bookcase:   0.7621
+board:   0.7190
+clutter:   0.6155
+val_loss=1.1830, val_miou=0.6698, val_oa=0.8894, val_macc=0.7369
+-------------------------------------------------------
+Epoch 58
+
+ceiling:   0.9362
+floor:   0.9795
+wall:   0.8170
+beam:   0.0000
+column:   0.1651
+window:   0.5180
+door:   0.7465
+table:   0.8079
+chair:   0.9090
+sofa:   0.7643
+bookcase:   0.7570
+board:   0.7145
+clutter:   0.5965
+val_loss=1.1865, val_miou=0.6701, val_oa=0.8911, val_macc=0.7270
+-------------------------------------------------------
+Epoch 59
+
+ceiling:   0.9384
+floor:   0.9793
+wall:   0.8251
+beam:   0.0000
+column:   0.1937
+window:   0.5651
+door:   0.7414
+table:   0.8086
+chair:   0.9140
+sofa:   0.7871
+bookcase:   0.7619
+board:   0.7430
+clutter:   0.6110
+val_loss=1.1772, val_miou=0.6822, val_oa=0.8950, val_macc=0.7410
+-------------------------------------------------------
+Epoch 60
+
+ceiling:   0.9418
+floor:   0.9794
+wall:   0.8295
+beam:   0.0000
+column:   0.2666
+window:   0.5434
+door:   0.7157
+table:   0.8133
+chair:   0.9102
+sofa:   0.7230
+bookcase:   0.7653
+board:   0.7449
+clutter:   0.6164
+val_loss=1.1745, val_miou=0.6807, val_oa=0.8973, val_macc=0.7421
+-------------------------------------------------------
+Epoch 61
+
+ceiling:   0.9412
+floor:   0.9796
+wall:   0.8192
+beam:   0.0000
+column:   0.2085
+window:   0.5211
+door:   0.7150
+table:   0.8172
+chair:   0.9168
+sofa:   0.7827
+bookcase:   0.7698
+board:   0.7573
+clutter:   0.6242
+val_loss=1.1801, val_miou=0.6810, val_oa=0.8945, val_macc=0.7451
+-------------------------------------------------------
+Epoch 62
+
+ceiling:   0.9468
+floor:   0.9800
+wall:   0.8254
+beam:   0.0000
+column:   0.3227
+window:   0.5298
+door:   0.7115
+table:   0.8095
+chair:   0.9087
+sofa:   0.7708
+bookcase:   0.7739
+board:   0.7270
+clutter:   0.6290
+val_loss=1.1728, val_miou=0.6873, val_oa=0.8980, val_macc=0.7557
+-------------------------------------------------------
+Epoch 63
+
+ceiling:   0.9463
+floor:   0.9795
+wall:   0.8329
+beam:   0.0000
+column:   0.2706
+window:   0.5698
+door:   0.7121
+table:   0.7973
+chair:   0.9091
+sofa:   0.7500
+bookcase:   0.7630
+board:   0.7450
+clutter:   0.6136
+val_loss=1.1765, val_miou=0.6838, val_oa=0.8972, val_macc=0.7523
+-------------------------------------------------------
+Epoch 64
+
+ceiling:   0.9477
+floor:   0.9793
+wall:   0.8264
+beam:   0.0000
+column:   0.2162
+window:   0.5237
+door:   0.7387
+table:   0.8115
+chair:   0.9158
+sofa:   0.8197
+bookcase:   0.7647
+board:   0.7189
+clutter:   0.6193
+val_loss=1.1749, val_miou=0.6832, val_oa=0.8966, val_macc=0.7465
+-------------------------------------------------------
+Epoch 65
+
+ceiling:   0.9398
+floor:   0.9793
+wall:   0.8277
+beam:   0.0000
+column:   0.2548
+window:   0.5075
+door:   0.7266
+table:   0.8067
+chair:   0.9092
+sofa:   0.6744
+bookcase:   0.7682
+board:   0.6867
+clutter:   0.6078
+val_loss=1.1743, val_miou=0.6684, val_oa=0.8952, val_macc=0.7447
+-------------------------------------------------------
+Epoch 66
+
+ceiling:   0.9462
+floor:   0.9798
+wall:   0.8309
+beam:   0.0000
+column:   0.3028
+window:   0.5594
+door:   0.7205
+table:   0.8049
+chair:   0.9099
+sofa:   0.7837
+bookcase:   0.7580
+board:   0.7591
+clutter:   0.6235
+val_loss=1.1736, val_miou=0.6907, val_oa=0.8980, val_macc=0.7527
+-------------------------------------------------------
+Epoch 67
+
+ceiling:   0.9490
+floor:   0.9799
+wall:   0.8333
+beam:   0.0000
+column:   0.2927
+window:   0.5375
+door:   0.7296
+table:   0.8117
+chair:   0.9137
+sofa:   0.7487
+bookcase:   0.7674
+board:   0.7952
+clutter:   0.6297
+val_loss=1.1667, val_miou=0.6914, val_oa=0.9007, val_macc=0.7525
+-------------------------------------------------------
+Epoch 68
+
+ceiling:   0.9457
+floor:   0.9791
+wall:   0.8273
+beam:   0.0000
+column:   0.2703
+window:   0.5465
+door:   0.7606
+table:   0.8111
+chair:   0.9096
+sofa:   0.7804
+bookcase:   0.7719
+board:   0.7368
+clutter:   0.6170
+val_loss=1.1710, val_miou=0.6890, val_oa=0.8979, val_macc=0.7496
+-------------------------------------------------------
+Epoch 69
+
+ceiling:   0.9474
+floor:   0.9795
+wall:   0.8231
+beam:   0.0000
+column:   0.2232
+window:   0.5194
+door:   0.7363
+table:   0.8138
+chair:   0.9098
+sofa:   0.7650
+bookcase:   0.7693
+board:   0.7640
+clutter:   0.6308
+val_loss=1.1771, val_miou=0.6832, val_oa=0.8972, val_macc=0.7432
+-------------------------------------------------------
+Epoch 70
+
+ceiling:   0.9463
+floor:   0.9796
+wall:   0.8251
+beam:   0.0000
+column:   0.2901
+window:   0.5530
+door:   0.7432
+table:   0.8040
+chair:   0.9131
+sofa:   0.7821
+bookcase:   0.7749
+board:   0.7329
+clutter:   0.6255
+val_loss=1.1679, val_miou=0.6900, val_oa=0.8988, val_macc=0.7485
+-------------------------------------------------------
+Epoch 71
+
+ceiling:   0.9464
+floor:   0.9802
+wall:   0.8314
+beam:   0.0000
+column:   0.2447
+window:   0.5408
+door:   0.7433
+table:   0.8054
+chair:   0.9058
+sofa:   0.7909
+bookcase:   0.7644
+board:   0.7619
+clutter:   0.6231
+val_loss=1.1722, val_miou=0.6876, val_oa=0.8989, val_macc=0.7482
+-------------------------------------------------------
+Epoch 72
+
+ceiling:   0.9467
+floor:   0.9797
+wall:   0.8262
+beam:   0.0000
+column:   0.2867
+window:   0.5381
+door:   0.7250
+table:   0.7999
+chair:   0.9051
+sofa:   0.7678
+bookcase:   0.7644
+board:   0.7778
+clutter:   0.6228
+val_loss=1.1806, val_miou=0.6877, val_oa=0.8960, val_macc=0.7536
+-------------------------------------------------------
+Epoch 73
+
+ceiling:   0.9453
+floor:   0.9794
+wall:   0.8201
+beam:   0.0000
+column:   0.2193
+window:   0.5634
+door:   0.7085
+table:   0.7867
+chair:   0.9124
+sofa:   0.7671
+bookcase:   0.7636
+board:   0.7564
+clutter:   0.6116
+val_loss=1.1798, val_miou=0.6795, val_oa=0.8945, val_macc=0.7435
+-------------------------------------------------------
+Epoch 74
+
+ceiling:   0.9451
+floor:   0.9800
+wall:   0.8259
+beam:   0.0000
+column:   0.3059
+window:   0.5411
+door:   0.7142
+table:   0.8080
+chair:   0.9073
+sofa:   0.7663
+bookcase:   0.7651
+board:   0.7489
+clutter:   0.6197
+val_loss=1.1740, val_miou=0.6867, val_oa=0.8968, val_macc=0.7516
+-------------------------------------------------------
+Epoch 75
+
+ceiling:   0.9487
+floor:   0.9802
+wall:   0.8234
+beam:   0.0000
+column:   0.2747
+window:   0.5345
+door:   0.7473
+table:   0.8031
+chair:   0.9006
+sofa:   0.6670
+bookcase:   0.7600
+board:   0.7534
+clutter:   0.6279
+val_loss=1.1762, val_miou=0.6785, val_oa=0.8974, val_macc=0.7349
+-------------------------------------------------------
+Epoch 76
+
+ceiling:   0.9482
+floor:   0.9799
+wall:   0.8267
+beam:   0.0000
+column:   0.2739
+window:   0.5538
+door:   0.7336
+table:   0.8049
+chair:   0.9112
+sofa:   0.7800
+bookcase:   0.7612
+board:   0.7706
+clutter:   0.6290
+val_loss=1.1765, val_miou=0.6902, val_oa=0.8980, val_macc=0.7560
+-------------------------------------------------------
+Epoch 77
+
+ceiling:   0.9463
+floor:   0.9800
+wall:   0.8311
+beam:   0.0000
+column:   0.3077
+window:   0.5508
+door:   0.7220
+table:   0.8069
+chair:   0.9103
+sofa:   0.7709
+bookcase:   0.7635
+board:   0.7487
+clutter:   0.6273
+val_loss=1.1735, val_miou=0.6896, val_oa=0.8982, val_macc=0.7544
+-------------------------------------------------------
+Epoch 78
+
+ceiling:   0.9451
+floor:   0.9797
+wall:   0.8288
+beam:   0.0000
+column:   0.2793
+window:   0.5586
+door:   0.7212
+table:   0.8003
+chair:   0.9149
+sofa:   0.7774
+bookcase:   0.7766
+board:   0.7840
+clutter:   0.6302
+val_loss=1.1693, val_miou=0.6920, val_oa=0.8994, val_macc=0.7523
+-------------------------------------------------------
+Epoch 79
+
+ceiling:   0.9466
+floor:   0.9801
+wall:   0.8331
+beam:   0.0000
+column:   0.2884
+window:   0.5398
+door:   0.7247
+table:   0.8007
+chair:   0.9139
+sofa:   0.7851
+bookcase:   0.7702
+board:   0.7815
+clutter:   0.6300
+val_loss=1.1704, val_miou=0.6919, val_oa=0.9003, val_macc=0.7539
+-------------------------------------------------------
+Epoch 80
+
+ceiling:   0.9463
+floor:   0.9801
+wall:   0.8342
+beam:   0.0000
+column:   0.3365
+window:   0.5554
+door:   0.7236
+table:   0.8059
+chair:   0.9097
+sofa:   0.7585
+bookcase:   0.7624
+board:   0.7616
+clutter:   0.6287
+val_loss=1.1697, val_miou=0.6925, val_oa=0.9000, val_macc=0.7552
+-------------------------------------------------------
+Epoch 81
+
+ceiling:   0.9449
+floor:   0.9797
+wall:   0.8317
+beam:   0.0000
+column:   0.3103
+window:   0.5537
+door:   0.7335
+table:   0.8039
+chair:   0.9117
+sofa:   0.7892
+bookcase:   0.7635
+board:   0.7537
+clutter:   0.6243
+val_loss=1.1710, val_miou=0.6923, val_oa=0.8989, val_macc=0.7549
+-------------------------------------------------------
+Epoch 82
+
+ceiling:   0.9433
+floor:   0.9798
+wall:   0.8250
+beam:   0.0000
+column:   0.2658
+window:   0.5483
+door:   0.7398
+table:   0.8109
+chair:   0.9132
+sofa:   0.7724
+bookcase:   0.7678
+board:   0.7567
+clutter:   0.6156
+val_loss=1.1728, val_miou=0.6876, val_oa=0.8968, val_macc=0.7469
+-------------------------------------------------------
+Epoch 83
+
+ceiling:   0.9463
+floor:   0.9797
+wall:   0.8275
+beam:   0.0000
+column:   0.2682
+window:   0.5464
+door:   0.7398
+table:   0.8086
+chair:   0.9182
+sofa:   0.7816
+bookcase:   0.7706
+board:   0.7684
+clutter:   0.6281
+val_loss=1.1693, val_miou=0.6910, val_oa=0.8991, val_macc=0.7493
+-------------------------------------------------------
+Epoch 84
+
+ceiling:   0.9467
+floor:   0.9798
+wall:   0.8297
+beam:   0.0000
+column:   0.2550
+window:   0.5662
+door:   0.7429
+table:   0.8016
+chair:   0.9150
+sofa:   0.7970
+bookcase:   0.7691
+board:   0.7736
+clutter:   0.6310
+val_loss=1.1728, val_miou=0.6929, val_oa=0.8995, val_macc=0.7541
+-------------------------------------------------------
+Epoch 85
+
+ceiling:   0.9477
+floor:   0.9798
+wall:   0.8294
+beam:   0.0000
+column:   0.2599
+window:   0.5353
+door:   0.7431
+table:   0.7960
+chair:   0.9136
+sofa:   0.7943
+bookcase:   0.7749
+board:   0.7742
+clutter:   0.6329
+val_loss=1.1706, val_miou=0.6908, val_oa=0.8999, val_macc=0.7513
+-------------------------------------------------------
+Epoch 86
+
+ceiling:   0.9466
+floor:   0.9798
+wall:   0.8240
+beam:   0.0000
+column:   0.2988
+window:   0.5400
+door:   0.7430
+table:   0.8074
+chair:   0.9105
+sofa:   0.7726
+bookcase:   0.7722
+board:   0.7424
+clutter:   0.6374
+val_loss=1.1736, val_miou=0.6904, val_oa=0.8990, val_macc=0.7505
+-------------------------------------------------------
+Epoch 87
+
+ceiling:   0.9450
+floor:   0.9800
+wall:   0.8283
+beam:   0.0000
+column:   0.2494
+window:   0.5542
+door:   0.7498
+table:   0.7948
+chair:   0.9106
+sofa:   0.7920
+bookcase:   0.7667
+board:   0.7592
+clutter:   0.6263
+val_loss=1.1742, val_miou=0.6889, val_oa=0.8981, val_macc=0.7493
+-------------------------------------------------------
+Epoch 88
+
+ceiling:   0.9456
+floor:   0.9800
+wall:   0.8259
+beam:   0.0000
+column:   0.2850
+window:   0.5433
+door:   0.7463
+table:   0.8042
+chair:   0.9153
+sofa:   0.7770
+bookcase:   0.7686
+board:   0.7663
+clutter:   0.6258
+val_loss=1.1759, val_miou=0.6910, val_oa=0.8984, val_macc=0.7500
+-------------------------------------------------------
+Epoch 89
+
+ceiling:   0.9460
+floor:   0.9799
+wall:   0.8252
+beam:   0.0000
+column:   0.2530
+window:   0.5556
+door:   0.7403
+table:   0.8073
+chair:   0.9129
+sofa:   0.7966
+bookcase:   0.7707
+board:   0.7674
+clutter:   0.6263
+val_loss=1.1753, val_miou=0.6909, val_oa=0.8981, val_macc=0.7505
+-------------------------------------------------------
+Epoch 90
+
+ceiling:   0.9450
+floor:   0.9798
+wall:   0.8281
+beam:   0.0000
+column:   0.2181
+window:   0.5542
+door:   0.7440
+table:   0.8109
+chair:   0.9113
+sofa:   0.7610
+bookcase:   0.7689
+board:   0.7553
+clutter:   0.6250
+val_loss=1.1705, val_miou=0.6847, val_oa=0.8985, val_macc=0.7447
+-------------------------------------------------------
+Epoch 91
+
+ceiling:   0.9464
+floor:   0.9798
+wall:   0.8305
+beam:   0.0000
+column:   0.2539
+window:   0.5557
+door:   0.7445
+table:   0.8014
+chair:   0.9118
+sofa:   0.7709
+bookcase:   0.7692
+board:   0.7714
+clutter:   0.6264
+val_loss=1.1691, val_miou=0.6894, val_oa=0.8997, val_macc=0.7487
+-------------------------------------------------------
+Epoch 92
+
+ceiling:   0.9459
+floor:   0.9799
+wall:   0.8306
+beam:   0.0000
+column:   0.2727
+window:   0.5543
+door:   0.7439
+table:   0.8039
+chair:   0.9101
+sofa:   0.7855
+bookcase:   0.7712
+board:   0.7803
+clutter:   0.6359
+val_loss=1.1701, val_miou=0.6934, val_oa=0.9002, val_macc=0.7541
+-------------------------------------------------------
+Epoch 93
+
+ceiling:   0.9451
+floor:   0.9799
+wall:   0.8287
+beam:   0.0000
+column:   0.2738
+window:   0.5479
+door:   0.7405
+table:   0.8041
+chair:   0.9102
+sofa:   0.7829
+bookcase:   0.7733
+board:   0.7617
+clutter:   0.6271
+val_loss=1.1713, val_miou=0.6904, val_oa=0.8992, val_macc=0.7505
+-------------------------------------------------------
+Epoch 94
+
+ceiling:   0.9450
+floor:   0.9799
+wall:   0.8292
+beam:   0.0000
+column:   0.2652
+window:   0.5468
+door:   0.7446
+table:   0.8002
+chair:   0.9149
+sofa:   0.7962
+bookcase:   0.7736
+board:   0.7731
+clutter:   0.6262
+val_loss=1.1732, val_miou=0.6919, val_oa=0.8995, val_macc=0.7519
+-------------------------------------------------------
+Epoch 95
+
+ceiling:   0.9453
+floor:   0.9798
+wall:   0.8309
+beam:   0.0000
+column:   0.2781
+window:   0.5496
+door:   0.7353
+table:   0.8058
+chair:   0.9105
+sofa:   0.7824
+bookcase:   0.7712
+board:   0.7743
+clutter:   0.6306
+val_loss=1.1706, val_miou=0.6918, val_oa=0.9001, val_macc=0.7528
+-------------------------------------------------------
+Epoch 96
+
+ceiling:   0.9442
+floor:   0.9798
+wall:   0.8291
+beam:   0.0000
+column:   0.2454
+window:   0.5550
+door:   0.7405
+table:   0.8052
+chair:   0.9115
+sofa:   0.7869
+bookcase:   0.7723
+board:   0.7932
+clutter:   0.6269
+val_loss=1.1712, val_miou=0.6915, val_oa=0.8993, val_macc=0.7522
+-------------------------------------------------------
+Epoch 97
+
+ceiling:   0.9474
+floor:   0.9800
+wall:   0.8292
+beam:   0.0000
+column:   0.2530
+window:   0.5594
+door:   0.7364
+table:   0.8092
+chair:   0.9140
+sofa:   0.7727
+bookcase:   0.7746
+board:   0.7860
+clutter:   0.6353
+val_loss=1.1699, val_miou=0.6921, val_oa=0.9003, val_macc=0.7521
+-------------------------------------------------------
+Epoch 98
+
+ceiling:   0.9465
+floor:   0.9798
+wall:   0.8318
+beam:   0.0000
+column:   0.2743
+window:   0.5522
+door:   0.7381
+table:   0.8075
+chair:   0.9131
+sofa:   0.8226
+bookcase:   0.7743
+board:   0.7676
+clutter:   0.6348
+val_loss=1.1690, val_miou=0.6956, val_oa=0.9009, val_macc=0.7560
+-------------------------------------------------------
+Epoch 99
+
+ceiling:   0.9465
+floor:   0.9799
+wall:   0.8287
+beam:   0.0000
+column:   0.2503
+window:   0.5514
+door:   0.7346
+table:   0.8030
+chair:   0.9139
+sofa:   0.7965
+bookcase:   0.7713
+board:   0.7712
+clutter:   0.6264
+val_loss=1.1726, val_miou=0.6903, val_oa=0.8991, val_macc=0.7500
+-------------------------------------------------------
+ceiling:   0.9542
+floor:   0.9859
+wall:   0.8470
+beam:   0.0000
+column:   0.2779
+window:   0.5916
+door:   0.7433
+table:   0.8297
+chair:   0.9198
+sofa:   0.7957
+bookcase:   0.7731
+board:   0.7940
+clutter:   0.6295
+test_loss=1.1475, test_miou=0.7032, test_oa=0.9090, test_macc=0.7598
+-------------------------------------------------------

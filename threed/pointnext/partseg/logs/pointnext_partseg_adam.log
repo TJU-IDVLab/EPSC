@@ -1,0 +1,760 @@
+Epoch 0
+
+Airplane:   0.7183
+Bag:   0.4472
+Cap:   0.3683
+Car:   0.5226
+Chair:   0.7570
+Earphone:   0.5458
+Guitar:   0.8684
+Knife:   0.7864
+Lamp:   0.7512
+Laptop:   0.9352
+Motorbike:   0.2096
+Mug:   0.5642
+Pistol:   0.5556
+Rocket:   0.2434
+Skateboard:   0.5449
+Table:   0.7808
+val_loss=0.0044, ins_miou=0.7343, cat_miou=0.5999
+-------------------------------------------------------
+Epoch 1
+
+Airplane:   0.7402
+Bag:   0.4472
+Cap:   0.7335
+Car:   0.6527
+Chair:   0.8761
+Earphone:   0.6391
+Guitar:   0.8969
+Knife:   0.8267
+Lamp:   0.8066
+Laptop:   0.9521
+Motorbike:   0.2508
+Mug:   0.8827
+Pistol:   0.6716
+Rocket:   0.4706
+Skateboard:   0.6617
+Table:   0.7939
+val_loss=0.0026, ins_miou=0.7966, cat_miou=0.7064
+-------------------------------------------------------
+Epoch 2
+
+Airplane:   0.7581
+Bag:   0.5969
+Cap:   0.7248
+Car:   0.6646
+Chair:   0.8902
+Earphone:   0.6473
+Guitar:   0.8847
+Knife:   0.8357
+Lamp:   0.7772
+Laptop:   0.9580
+Motorbike:   0.2633
+Mug:   0.8837
+Pistol:   0.7158
+Rocket:   0.4380
+Skateboard:   0.6436
+Table:   0.6256
+val_loss=0.0028, ins_miou=0.7513, cat_miou=0.7067
+-------------------------------------------------------
+Epoch 3
+
+Airplane:   0.7747
+Bag:   0.5545
+Cap:   0.8320
+Car:   0.6753
+Chair:   0.8903
+Earphone:   0.6585
+Guitar:   0.8919
+Knife:   0.8520
+Lamp:   0.8090
+Laptop:   0.9488
+Motorbike:   0.3409
+Mug:   0.8853
+Pistol:   0.7751
+Rocket:   0.4807
+Skateboard:   0.7317
+Table:   0.8240
+val_loss=0.0022, ins_miou=0.8198, cat_miou=0.7453
+-------------------------------------------------------
+Epoch 4
+
+Airplane:   0.7672
+Bag:   0.7180
+Cap:   0.8301
+Car:   0.7265
+Chair:   0.8908
+Earphone:   0.6663
+Guitar:   0.8788
+Knife:   0.8558
+Lamp:   0.8039
+Laptop:   0.9501
+Motorbike:   0.3885
+Mug:   0.9275
+Pistol:   0.7851
+Rocket:   0.4836
+Skateboard:   0.7287
+Table:   0.8153
+val_loss=0.0022, ins_miou=0.8206, cat_miou=0.7635
+-------------------------------------------------------
+Epoch 5
+
+Airplane:   0.7842
+Bag:   0.5224
+Cap:   0.8373
+Car:   0.7080
+Chair:   0.8953
+Earphone:   0.6204
+Guitar:   0.8961
+Knife:   0.8758
+Lamp:   0.8154
+Laptop:   0.9534
+Motorbike:   0.4564
+Mug:   0.9370
+Pistol:   0.7981
+Rocket:   0.5553
+Skateboard:   0.6850
+Table:   0.7768
+val_loss=0.0023, ins_miou=0.8143, cat_miou=0.7573
+-------------------------------------------------------
+Epoch 6
+
+Airplane:   0.7820
+Bag:   0.7751
+Cap:   0.8120
+Car:   0.7128
+Chair:   0.8906
+Earphone:   0.7323
+Guitar:   0.8767
+Knife:   0.7881
+Lamp:   0.7787
+Laptop:   0.9577
+Motorbike:   0.5573
+Mug:   0.9230
+Pistol:   0.7223
+Rocket:   0.5714
+Skateboard:   0.6970
+Table:   0.8079
+val_loss=0.0023, ins_miou=0.8176, cat_miou=0.7741
+-------------------------------------------------------
+Epoch 7
+
+Airplane:   0.7905
+Bag:   0.7844
+Cap:   0.7863
+Car:   0.7115
+Chair:   0.8971
+Earphone:   0.6641
+Guitar:   0.9057
+Knife:   0.8368
+Lamp:   0.8071
+Laptop:   0.9558
+Motorbike:   0.3916
+Mug:   0.9296
+Pistol:   0.7926
+Rocket:   0.5866
+Skateboard:   0.6852
+Table:   0.8176
+val_loss=0.0021, ins_miou=0.8265, cat_miou=0.7714
+-------------------------------------------------------
+Epoch 8
+
+Airplane:   0.7733
+Bag:   0.8046
+Cap:   0.8245
+Car:   0.6897
+Chair:   0.8985
+Earphone:   0.5659
+Guitar:   0.8998
+Knife:   0.8613
+Lamp:   0.7774
+Laptop:   0.9539
+Motorbike:   0.5245
+Mug:   0.9296
+Pistol:   0.7761
+Rocket:   0.5449
+Skateboard:   0.7465
+Table:   0.8189
+val_loss=0.0022, ins_miou=0.8237, cat_miou=0.7743
+-------------------------------------------------------
+Epoch 9
+
+Airplane:   0.8134
+Bag:   0.8162
+Cap:   0.8352
+Car:   0.7422
+Chair:   0.9031
+Earphone:   0.7222
+Guitar:   0.8840
+Knife:   0.8521
+Lamp:   0.7979
+Laptop:   0.9594
+Motorbike:   0.5211
+Mug:   0.9320
+Pistol:   0.7947
+Rocket:   0.5365
+Skateboard:   0.7416
+Table:   0.8224
+val_loss=0.0020, ins_miou=0.8356, cat_miou=0.7921
+-------------------------------------------------------
+Epoch 10
+
+Airplane:   0.7620
+Bag:   0.8198
+Cap:   0.8197
+Car:   0.7466
+Chair:   0.8814
+Earphone:   0.7140
+Guitar:   0.8967
+Knife:   0.8482
+Lamp:   0.8272
+Laptop:   0.9533
+Motorbike:   0.5382
+Mug:   0.9313
+Pistol:   0.7743
+Rocket:   0.4732
+Skateboard:   0.7125
+Table:   0.8083
+val_loss=0.0023, ins_miou=0.8229, cat_miou=0.7817
+-------------------------------------------------------
+Epoch 11
+
+Airplane:   0.7891
+Bag:   0.8159
+Cap:   0.8494
+Car:   0.7343
+Chair:   0.9034
+Earphone:   0.7345
+Guitar:   0.8537
+Knife:   0.8112
+Lamp:   0.8237
+Laptop:   0.9568
+Motorbike:   0.5493
+Mug:   0.9332
+Pistol:   0.8136
+Rocket:   0.5832
+Skateboard:   0.7321
+Table:   0.8204
+val_loss=0.0020, ins_miou=0.8324, cat_miou=0.7940
+-------------------------------------------------------
+Epoch 12
+
+Airplane:   0.7866
+Bag:   0.6068
+Cap:   0.8466
+Car:   0.7471
+Chair:   0.8997
+Earphone:   0.7210
+Guitar:   0.9010
+Knife:   0.8760
+Lamp:   0.8224
+Laptop:   0.9560
+Motorbike:   0.6329
+Mug:   0.9447
+Pistol:   0.7935
+Rocket:   0.5129
+Skateboard:   0.7360
+Table:   0.8180
+val_loss=0.0020, ins_miou=0.8355, cat_miou=0.7876
+-------------------------------------------------------
+Epoch 13
+
+Airplane:   0.7966
+Bag:   0.7651
+Cap:   0.8180
+Car:   0.7636
+Chair:   0.9003
+Earphone:   0.7239
+Guitar:   0.8939
+Knife:   0.8040
+Lamp:   0.8202
+Laptop:   0.9603
+Motorbike:   0.4756
+Mug:   0.9268
+Pistol:   0.7926
+Rocket:   0.5858
+Skateboard:   0.7287
+Table:   0.8191
+val_loss=0.0020, ins_miou=0.8334, cat_miou=0.7859
+-------------------------------------------------------
+Epoch 14
+
+Airplane:   0.8171
+Bag:   0.8230
+Cap:   0.8088
+Car:   0.7747
+Chair:   0.9047
+Earphone:   0.7829
+Guitar:   0.9089
+Knife:   0.8769
+Lamp:   0.8324
+Laptop:   0.9484
+Motorbike:   0.5188
+Mug:   0.9496
+Pistol:   0.8145
+Rocket:   0.5745
+Skateboard:   0.7377
+Table:   0.8204
+val_loss=0.0019, ins_miou=0.8436, cat_miou=0.8058
+-------------------------------------------------------
+Epoch 15
+
+Airplane:   0.7931
+Bag:   0.7919
+Cap:   0.8303
+Car:   0.7628
+Chair:   0.9037
+Earphone:   0.7178
+Guitar:   0.8707
+Knife:   0.8762
+Lamp:   0.8202
+Laptop:   0.9575
+Motorbike:   0.5760
+Mug:   0.9471
+Pistol:   0.8023
+Rocket:   0.6216
+Skateboard:   0.7503
+Table:   0.8199
+val_loss=0.0020, ins_miou=0.8374, cat_miou=0.8026
+-------------------------------------------------------
+Epoch 16
+
+Airplane:   0.7943
+Bag:   0.8235
+Cap:   0.8195
+Car:   0.7602
+Chair:   0.9016
+Earphone:   0.7295
+Guitar:   0.9040
+Knife:   0.8677
+Lamp:   0.8229
+Laptop:   0.9538
+Motorbike:   0.6257
+Mug:   0.9151
+Pistol:   0.8031
+Rocket:   0.5522
+Skateboard:   0.7064
+Table:   0.8227
+val_loss=0.0019, ins_miou=0.8394, cat_miou=0.8001
+-------------------------------------------------------
+Epoch 17
+
+Airplane:   0.8139
+Bag:   0.8225
+Cap:   0.8263
+Car:   0.7607
+Chair:   0.9053
+Earphone:   0.7749
+Guitar:   0.9027
+Knife:   0.8661
+Lamp:   0.8196
+Laptop:   0.9564
+Motorbike:   0.5266
+Mug:   0.9356
+Pistol:   0.7931
+Rocket:   0.6215
+Skateboard:   0.7384
+Table:   0.8238
+val_loss=0.0019, ins_miou=0.8418, cat_miou=0.8055
+-------------------------------------------------------
+Epoch 18
+
+Airplane:   0.8052
+Bag:   0.8216
+Cap:   0.8488
+Car:   0.7708
+Chair:   0.9090
+Earphone:   0.7657
+Guitar:   0.8946
+Knife:   0.8728
+Lamp:   0.8314
+Laptop:   0.9596
+Motorbike:   0.4537
+Mug:   0.9402
+Pistol:   0.8036
+Rocket:   0.6055
+Skateboard:   0.7458
+Table:   0.8275
+val_loss=0.0019, ins_miou=0.8433, cat_miou=0.8035
+-------------------------------------------------------
+Epoch 19
+
+Airplane:   0.8140
+Bag:   0.7965
+Cap:   0.8593
+Car:   0.7724
+Chair:   0.9086
+Earphone:   0.7764
+Guitar:   0.8992
+Knife:   0.8745
+Lamp:   0.8354
+Laptop:   0.9598
+Motorbike:   0.5471
+Mug:   0.9380
+Pistol:   0.7962
+Rocket:   0.6236
+Skateboard:   0.7491
+Table:   0.8242
+val_loss=0.0018, ins_miou=0.8457, cat_miou=0.8109
+-------------------------------------------------------
+Epoch 20
+
+Airplane:   0.8125
+Bag:   0.7714
+Cap:   0.8577
+Car:   0.7671
+Chair:   0.9002
+Earphone:   0.7629
+Guitar:   0.9098
+Knife:   0.8773
+Lamp:   0.8194
+Laptop:   0.9301
+Motorbike:   0.6094
+Mug:   0.9293
+Pistol:   0.7967
+Rocket:   0.6268
+Skateboard:   0.7485
+Table:   0.8280
+val_loss=0.0019, ins_miou=0.8433, cat_miou=0.8092
+-------------------------------------------------------
+Epoch 21
+
+Airplane:   0.8307
+Bag:   0.7303
+Cap:   0.8798
+Car:   0.7698
+Chair:   0.9110
+Earphone:   0.7644
+Guitar:   0.9063
+Knife:   0.8765
+Lamp:   0.8186
+Laptop:   0.9591
+Motorbike:   0.6835
+Mug:   0.9371
+Pistol:   0.8148
+Rocket:   0.5974
+Skateboard:   0.7512
+Table:   0.8235
+val_loss=0.0019, ins_miou=0.8490, cat_miou=0.8159
+-------------------------------------------------------
+Epoch 22
+
+Airplane:   0.8154
+Bag:   0.7560
+Cap:   0.8874
+Car:   0.7731
+Chair:   0.9067
+Earphone:   0.7692
+Guitar:   0.9066
+Knife:   0.8701
+Lamp:   0.8062
+Laptop:   0.9584
+Motorbike:   0.5898
+Mug:   0.9530
+Pistol:   0.8108
+Rocket:   0.6189
+Skateboard:   0.7556
+Table:   0.8120
+val_loss=0.0020, ins_miou=0.8403, cat_miou=0.8118
+-------------------------------------------------------
+Epoch 23
+
+Airplane:   0.8255
+Bag:   0.7860
+Cap:   0.8902
+Car:   0.7774
+Chair:   0.9064
+Earphone:   0.5529
+Guitar:   0.9107
+Knife:   0.8746
+Lamp:   0.8259
+Laptop:   0.9570
+Motorbike:   0.6357
+Mug:   0.9403
+Pistol:   0.8176
+Rocket:   0.6373
+Skateboard:   0.7440
+Table:   0.8272
+val_loss=0.0019, ins_miou=0.8482, cat_miou=0.8068
+-------------------------------------------------------
+Epoch 24
+
+Airplane:   0.8284
+Bag:   0.8190
+Cap:   0.8750
+Car:   0.7463
+Chair:   0.9052
+Earphone:   0.6428
+Guitar:   0.9044
+Knife:   0.8642
+Lamp:   0.8314
+Laptop:   0.9544
+Motorbike:   0.5342
+Mug:   0.9320
+Pistol:   0.8339
+Rocket:   0.6562
+Skateboard:   0.7454
+Table:   0.8138
+val_loss=0.0022, ins_miou=0.8414, cat_miou=0.8054
+-------------------------------------------------------
+Epoch 25
+
+Airplane:   0.8287
+Bag:   0.8170
+Cap:   0.8792
+Car:   0.7706
+Chair:   0.9072
+Earphone:   0.7314
+Guitar:   0.9121
+Knife:   0.8065
+Lamp:   0.8296
+Laptop:   0.9589
+Motorbike:   0.6861
+Mug:   0.9411
+Pistol:   0.8051
+Rocket:   0.6124
+Skateboard:   0.7587
+Table:   0.8208
+val_loss=0.0019, ins_miou=0.8468, cat_miou=0.8166
+-------------------------------------------------------
+Epoch 26
+
+Airplane:   0.8336
+Bag:   0.8306
+Cap:   0.8402
+Car:   0.7668
+Chair:   0.9062
+Earphone:   0.7970
+Guitar:   0.9086
+Knife:   0.8652
+Lamp:   0.8383
+Laptop:   0.9622
+Motorbike:   0.6986
+Mug:   0.9552
+Pistol:   0.8255
+Rocket:   0.6474
+Skateboard:   0.7512
+Table:   0.8253
+val_loss=0.0019, ins_miou=0.8517, cat_miou=0.8282
+-------------------------------------------------------
+Epoch 27
+
+Airplane:   0.8336
+Bag:   0.8195
+Cap:   0.8731
+Car:   0.7697
+Chair:   0.9031
+Earphone:   0.7691
+Guitar:   0.9135
+Knife:   0.8797
+Lamp:   0.8369
+Laptop:   0.9617
+Motorbike:   0.7030
+Mug:   0.9129
+Pistol:   0.7956
+Rocket:   0.6708
+Skateboard:   0.7473
+Table:   0.8339
+val_loss=0.0018, ins_miou=0.8532, cat_miou=0.8265
+-------------------------------------------------------
+Epoch 28
+
+Airplane:   0.8314
+Bag:   0.7660
+Cap:   0.8060
+Car:   0.7749
+Chair:   0.9052
+Earphone:   0.7800
+Guitar:   0.9131
+Knife:   0.8771
+Lamp:   0.8276
+Laptop:   0.9569
+Motorbike:   0.6322
+Mug:   0.9211
+Pistol:   0.7906
+Rocket:   0.5874
+Skateboard:   0.7506
+Table:   0.8181
+val_loss=0.0019, ins_miou=0.8460, cat_miou=0.8086
+-------------------------------------------------------
+Epoch 29
+
+Airplane:   0.8291
+Bag:   0.8188
+Cap:   0.8793
+Car:   0.7839
+Chair:   0.9074
+Earphone:   0.7787
+Guitar:   0.8900
+Knife:   0.8699
+Lamp:   0.8115
+Laptop:   0.9570
+Motorbike:   0.7026
+Mug:   0.9428
+Pistol:   0.8274
+Rocket:   0.6539
+Skateboard:   0.7528
+Table:   0.8247
+val_loss=0.0019, ins_miou=0.8485, cat_miou=0.8269
+-------------------------------------------------------
+Epoch 30
+
+Airplane:   0.8356
+Bag:   0.8035
+Cap:   0.8769
+Car:   0.7893
+Chair:   0.9114
+Earphone:   0.7605
+Guitar:   0.9106
+Knife:   0.8763
+Lamp:   0.8322
+Laptop:   0.9588
+Motorbike:   0.6788
+Mug:   0.9423
+Pistol:   0.8311
+Rocket:   0.6404
+Skateboard:   0.7588
+Table:   0.8264
+val_loss=0.0018, ins_miou=0.8540, cat_miou=0.8270
+-------------------------------------------------------
+Epoch 31
+
+Airplane:   0.8363
+Bag:   0.8290
+Cap:   0.8872
+Car:   0.7684
+Chair:   0.9095
+Earphone:   0.8087
+Guitar:   0.9029
+Knife:   0.8773
+Lamp:   0.8383
+Laptop:   0.9486
+Motorbike:   0.6351
+Mug:   0.9404
+Pistol:   0.8103
+Rocket:   0.6178
+Skateboard:   0.7508
+Table:   0.8244
+val_loss=0.0019, ins_miou=0.8508, cat_miou=0.8241
+-------------------------------------------------------
+Epoch 32
+
+Airplane:   0.8351
+Bag:   0.8426
+Cap:   0.8588
+Car:   0.7888
+Chair:   0.9105
+Earphone:   0.7763
+Guitar:   0.9108
+Knife:   0.8824
+Lamp:   0.8329
+Laptop:   0.9616
+Motorbike:   0.6905
+Mug:   0.9379
+Pistol:   0.8106
+Rocket:   0.6044
+Skateboard:   0.7504
+Table:   0.8308
+val_loss=0.0018, ins_miou=0.8551, cat_miou=0.8265
+-------------------------------------------------------
+Epoch 33
+
+Airplane:   0.8326
+Bag:   0.8288
+Cap:   0.8731
+Car:   0.7875
+Chair:   0.9121
+Earphone:   0.7878
+Guitar:   0.9105
+Knife:   0.8764
+Lamp:   0.8353
+Laptop:   0.9528
+Motorbike:   0.7173
+Mug:   0.9419
+Pistol:   0.8232
+Rocket:   0.6416
+Skateboard:   0.7453
+Table:   0.8304
+val_loss=0.0018, ins_miou=0.8557, cat_miou=0.8310
+-------------------------------------------------------
+Epoch 34
+
+Airplane:   0.8343
+Bag:   0.8201
+Cap:   0.8680
+Car:   0.7723
+Chair:   0.9120
+Earphone:   0.7937
+Guitar:   0.9159
+Knife:   0.8663
+Lamp:   0.8305
+Laptop:   0.9613
+Motorbike:   0.6936
+Mug:   0.9390
+Pistol:   0.8194
+Rocket:   0.6365
+Skateboard:   0.7409
+Table:   0.8233
+val_loss=0.0019, ins_miou=0.8521, cat_miou=0.8267
+-------------------------------------------------------
+Epoch 35
+
+Airplane:   0.8351
+Bag:   0.7926
+Cap:   0.8700
+Car:   0.7733
+Chair:   0.9139
+Earphone:   0.7938
+Guitar:   0.9112
+Knife:   0.8803
+Lamp:   0.8221
+Laptop:   0.9605
+Motorbike:   0.6961
+Mug:   0.9367
+Pistol:   0.8281
+Rocket:   0.6280
+Skateboard:   0.7581
+Table:   0.8279
+val_loss=0.0019, ins_miou=0.8535, cat_miou=0.8267
+-------------------------------------------------------
+Epoch 36
+
+Airplane:   0.8346
+Bag:   0.8326
+Cap:   0.8681
+Car:   0.7868
+Chair:   0.9137
+Earphone:   0.7965
+Guitar:   0.9166
+Knife:   0.8778
+Lamp:   0.8381
+Laptop:   0.9586
+Motorbike:   0.7412
+Mug:   0.9497
+Pistol:   0.8348
+Rocket:   0.5829
+Skateboard:   0.7549
+Table:   0.8354
+val_loss=0.0017, ins_miou=0.8591, cat_miou=0.8326
+-------------------------------------------------------
+Epoch 37
+
+Airplane:   0.8393
+Bag:   0.8408
+Cap:   0.8342
+Car:   0.7913
+Chair:   0.9114
+Earphone:   0.8082
+Guitar:   0.9138
+Knife:   0.8774
+Lamp:   0.8489
+Laptop:   0.9627
+Motorbike:   0.7204
+Mug:   0.9511
+Pistol:   0.8402
+Rocket:   0.6427
+Skateboard:   0.7597
+Table:   0.8324
+val_loss=0.0017, ins_miou=0.8595, cat_miou=0.8359
+-------------------------------------------------------

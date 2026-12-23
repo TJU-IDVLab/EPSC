@@ -1,0 +1,105 @@
+ceiling:   0.9628
+floor:   0.9601
+wall:   0.8322
+beam:   0.5601
+column:   0.6870
+window:   0.8337
+door:   0.8944
+table:   0.7311
+chair:   0.8547
+sofa:   0.8126
+bookcase:   0.6476
+board:   0.7411
+clutter:   0.7335
+test_loss=1.1138, test_miou=0.7885, test_oa=0.9095, test_macc=0.8663
+-------------------------------------------------------
+ceiling:   0.8894
+floor:   0.9241
+wall:   0.8473
+beam:   0.3771
+column:   0.7061
+window:   0.7815
+door:   0.8124
+table:   0.6609
+chair:   0.5663
+sofa:   0.7574
+bookcase:   0.5134
+board:   0.2375
+clutter:   0.5154
+test_loss=1.1828, test_miou=0.6607, test_oa=0.8697, test_macc=0.7718
+-------------------------------------------------------
+ceiling:   0.9582
+floor:   0.9812
+wall:   0.8882
+beam:   0.7644
+column:   0.6430
+window:   0.9029
+door:   0.9361
+table:   0.7834
+chair:   0.8627
+sofa:   0.9088
+bookcase:   0.7589
+board:   0.9057
+clutter:   0.7685
+test_loss=1.0594, test_miou=0.8509, test_oa=0.9379, test_macc=0.9248
+-------------------------------------------------------
+ceiling:   0.9472
+floor:   0.9731
+wall:   0.8406
+beam:   0.6649
+column:   0.7236
+window:   0.4395
+door:   0.7024
+table:   0.7256
+chair:   0.7521
+sofa:   0.5293
+bookcase:   0.6124
+board:   0.5556
+clutter:   0.6402
+test_loss=1.1506, test_miou=0.7005, test_oa=0.8914, test_macc=0.8118
+-------------------------------------------------------
+ceiling:   0.9550
+floor:   0.9853
+wall:   0.8559
+beam:   0.0000
+column:   0.3624
+window:   0.6055
+door:   0.7666
+table:   0.8361
+chair:   0.9298
+sofa:   0.8339
+bookcase:   0.7782
+board:   0.8141
+clutter:   0.6293
+test_loss=1.1293, test_miou=0.7194, test_oa=0.9141, test_macc=0.7752
+-------------------------------------------------------
+ceiling:   0.9684
+floor:   0.9794
+wall:   0.8970
+beam:   0.8230
+column:   0.7979
+window:   0.8780
+door:   0.9307
+table:   0.7968
+chair:   0.8983
+sofa:   0.8732
+bookcase:   0.7749
+board:   0.8480
+clutter:   0.7775
+test_loss=1.0692, test_miou=0.8648, test_oa=0.9427, test_macc=0.9239
+-------------------------------------------------------
+ceiling:   0.9445
+floor:   0.9658
+wall:   0.8557
+beam:   0.6207
+column:   0.6364
+window:   0.6899
+door:   0.8173
+table:   0.7753
+chair:   0.7494
+sofa:   0.7687
+bookcase:   0.7060
+board:   0.7094
+clutter:   0.6535
+miou=0.7610, oa=0.9080, macc=0.8386
+-------------------------------------------------------
