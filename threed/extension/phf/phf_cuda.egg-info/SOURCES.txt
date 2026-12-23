@@ -1,0 +1,8 @@
+phf.cu
+setup.py
+phf_cuda.egg-info/PKG-INFO
+phf_cuda.egg-info/SOURCES.txt
+phf_cuda.egg-info/dependency_links.txt
+phf_cuda.egg-info/top_level.txt
+test/test_01.py
+test/test_amp.py
